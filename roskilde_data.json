@@ -12,15 +12,15 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,997,956",
+    "BTC": "2,001,159",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "31",
-    "wind_speed": "14",
+    "temp": "25",
+    "feels_like": "25",
+    "wind_speed": "22",
     "wind_dir": "NE",
-    "aqi_value": "47",
+    "aqi_value": "45",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Pattaya’s Night Sky Roars to Life as 100,000 Flock to International Fireworks Festival",
-    "Pattaya Cricket Club reaches the final of the Chiang Mai 6s Tournament, 21-22Nov 2026",
     "Region 2 Police and Immigration Raid Luxury Pattaya House and Jomtien Condo, Arrest Six Chinese in Alleged Money-Laundering Operation Linked to Gambling and Scam Networks",
+    "Pattaya’s Night Sky Roars to Life as 100,000 Flock to International Fireworks Festival",
+    "Russian woman who died in Pattaya complained about an Indian criticizing her appearance · EIA",
+    "Pattaya Cricket Club reaches the final of the Chiang Mai 6s Tournament, 21-22Nov 2026",
     "More than 100,000 flock to Pattaya International Fireworks Festival",
-    "November 2026:Overview of the Pattaya Condominium Market by AMS",
-    "Sailors aboard embattled US aircraft carrier land in Pattaya after gruelling 286 days at sea"
+    "November 2026:Overview of the Pattaya Condominium Market by AMS"
   ],
   "flights": [
     {
@@ -468,8 +468,8 @@
       2055951,
       2059169,
       2021588,
-      1997956
+      2001159
     ]
   },
-  "last_update": "2026-11-28 20:37:50"
+  "last_update": "2026-11-29 04:21:38"
 }
