@@ -12,28 +12,28 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,970,564",
-    "BTC_trend": "↓"
+    "BTC": "2,045,610",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "31",
-    "wind_speed": "15",
-    "wind_dir": "ENE",
-    "aqi_value": "47",
+    "temp": "26",
+    "feels_like": "27",
+    "wind_speed": "18",
+    "wind_dir": "NE",
+    "aqi_value": "43",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "0.1"
+    "uv_index": "0.0"
   },
   "alert": {
-    "active": false,
-    "message": ""
+    "active": true,
+    "message": "⚠️ OFFICIAL WARNING: Heavy rain prompts flash flood warning for southern Thailand"
   },
   "news": [
+    "Sold-Out Tomorrowland Debut Sends Thai Flight and Hotel Rates Spiraling",
+    "Photo Tour: Pattaya International Fireworks Festival 2026 Concludes in Spectacular Fashion",
     "Thai Customs Tracks 113 Suspected Waste Shipments After Alert, 14 Shipping Containers Found in Violation at Laem Chabang Port",
     "Pattaya Police Looking Into Viral Video of Foreign Tourists Brawling on Beach During Fireworks Festival",
-    "Big Bike Rider Collides at Speed with Two Women on Scooter on South Pattaya Third Road During Fireworks Festival Weekend; All Three Seriously Injured",
-    "Construction Worker Suffers From Severe Electric Shock While Repairing Roof Near Market in Pattaya; CPR Continues at Local Hospital",
     "Pattaya fireworks fest earns B1.84bn, eyes drone show",
     "Pattaya fireworks festival generates 1.84 billion baht, drone show considered for 2027"
   ],
@@ -463,8 +463,8 @@
       2059169,
       2021588,
       2003347,
-      1970564
+      2045610
     ]
   },
-  "last_update": "2026-11-29 17:50:16"
+  "last_update": "2026-11-30 01:59:25"
 }
