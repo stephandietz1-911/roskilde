@@ -12,30 +12,30 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "2,002,243",
+    "BTC": "1,970,564",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "27",
-    "wind_speed": "20",
-    "wind_dir": "NE",
-    "aqi_value": "39",
+    "temp": "29",
+    "feels_like": "31",
+    "wind_speed": "15",
+    "wind_dir": "ENE",
+    "aqi_value": "47",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "3.0"
+    "uv_index": "0.1"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Pattaya cops nab six Chinese for crypto scam",
-    "Region 2 Police and Immigration Raid Luxury Pattaya House and Jomtien Condo, Arrest Six Chinese in Alleged Money-Laundering Operation Linked to Gambling and Scam Networks",
-    "Pattaya’s Night Sky Roars to Life as 100,000 Flock to International Fireworks Festival",
-    "Russian woman who died in Pattaya complained about an Indian criticizing her appearance · EIA",
-    "Pattaya Cricket Club reaches the final of the Chiang Mai 6s Tournament, 21-22Nov 2026",
-    "More than 100,000 flock to Pattaya International Fireworks Festival"
+    "Thai Customs Tracks 113 Suspected Waste Shipments After Alert, 14 Shipping Containers Found in Violation at Laem Chabang Port",
+    "Pattaya Police Looking Into Viral Video of Foreign Tourists Brawling on Beach During Fireworks Festival",
+    "Big Bike Rider Collides at Speed with Two Women on Scooter on South Pattaya Third Road During Fireworks Festival Weekend; All Three Seriously Injured",
+    "Construction Worker Suffers From Severe Electric Shock While Repairing Roof Near Market in Pattaya; CPR Continues at Local Hospital",
+    "Pattaya fireworks fest earns B1.84bn, eyes drone show",
+    "Pattaya fireworks festival generates 1.84 billion baht, drone show considered for 2027"
   ],
   "flights": [
     {
@@ -463,8 +463,8 @@
       2059169,
       2021588,
       2003347,
-      2002243
+      1970564
     ]
   },
-  "last_update": "2026-11-29 09:26:32"
+  "last_update": "2026-11-29 17:50:16"
 }
