@@ -1,41 +1,41 @@
 {
   "currencies": {
     "EUR": "37.11",
-    "EUR_trend": "↓",
+    "EUR_trend": "↑",
     "DKK": "4.97",
-    "DKK_trend": "→",
+    "DKK_trend": "↑",
     "NOK": "3.47",
-    "NOK_trend": "→",
+    "NOK_trend": "↑",
     "USD": "33.92",
-    "USD_trend": "→",
+    "USD_trend": "↑",
     "AUD": "22.58",
-    "AUD_trend": "↓",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "2,017,749",
+    "BTC": "2,023,236",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "34",
-    "wind_speed": "10",
-    "wind_dir": "E",
-    "aqi_value": "44",
+    "temp": "25",
+    "feels_like": "28",
+    "wind_speed": "13",
+    "wind_dir": "NE",
+    "aqi_value": "42",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "1.0"
+    "uv_index": "0.0"
   },
   "alert": {
-    "active": true,
-    "message": "⚠️ OFFICIAL WARNING: Heavy rain prompts flash flood warning for southern Thailand"
+    "active": false,
+    "message": ""
   },
   "news": [
+    "News | Changing tides: Pattaya hotels navigate Thailand's shifting tourism trends",
+    "Chonburi Police Detail Traffic Plan for Tomorrowland 2026 at Wisdom Valley, Including 700 Shuttle Buses and Roadside Parking Ban",
+    "Top National Thailand Stories From the Past Week: Pattaya International Fireworks Festival 2026 a Major Success, and More",
+    "Two Foreign Suspects Arrested in Pattaya Over Banknote Distraction Theft Scam",
     "Pattaya Open Basketball 2026 Concludes with Over 300,000 Baht in Prize Money, Showing City’s Sports Tourism Ambitions",
-    "Malaysian Livestream Seller Blacklisted by Thai Immigration After Viral Confrontation Draws Attention to Thai Laws Requiring a Work Permit to Monetize Online Content",
-    "Two foreign suspects arrested over banknote distraction thefts targeting Pattaya tourists",
-    "Sold-Out Tomorrowland Debut Sends Thai Flight and Hotel Rates Spiraling",
-    "Photo Tour: Pattaya International Fireworks Festival 2026 Concludes in Spectacular Fashion",
-    "Thai Customs Tracks 113 Suspected Waste Shipments After Alert, 14 Shipping Containers Found in Violation at Laem Chabang Port"
+    "HS-PAW - ATR 72-500 - Pattaya Airways"
   ],
   "flights": [
     {
@@ -153,7 +153,8 @@
       37.197,
       37.321,
       37.386,
-      37.177
+      37.177,
+      36.925
     ],
     "USD": [
       33.2649,
@@ -219,7 +220,8 @@
       33.9296,
       34.1299,
       34.0647,
-      33.9299
+      33.9299,
+      33.8948
     ],
     "DKK": [
       5.1579,
@@ -285,7 +287,8 @@
       4.9766,
       4.9932,
       5.0023,
-      4.9744
+      4.9744,
+      4.9407
     ],
     "NOK": [
       3.5637,
@@ -351,7 +354,8 @@
       3.465,
       3.4628,
       3.4882,
-      3.4794
+      3.4794,
+      3.4466
     ],
     "AUD": [
       23.7548,
@@ -417,7 +421,8 @@
       22.5341,
       22.4231,
       22.6034,
-      22.6261
+      22.6261,
+      22.4073
     ],
     "RUB": [
       0.4105,
@@ -459,8 +464,8 @@
       2021588,
       2003347,
       2040232,
-      2017749
+      2023236
     ]
   },
-  "last_update": "2026-11-30 16:54:36"
+  "last_update": "2026-12-01 06:07:07"
 }
