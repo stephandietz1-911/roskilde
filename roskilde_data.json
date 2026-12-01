@@ -1,28 +1,28 @@
 {
   "currencies": {
-    "EUR": "37.11",
-    "EUR_trend": "↑",
-    "DKK": "4.97",
-    "DKK_trend": "↑",
-    "NOK": "3.47",
-    "NOK_trend": "↑",
-    "USD": "33.92",
+    "EUR": "36.92",
+    "EUR_trend": "→",
+    "DKK": "4.94",
+    "DKK_trend": "↓",
+    "NOK": "3.45",
+    "NOK_trend": "↓",
+    "USD": "33.91",
     "USD_trend": "↑",
-    "AUD": "22.58",
+    "AUD": "22.42",
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "2,023,236",
-    "BTC_trend": "↓"
+    "BTC": "2,077,102",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "28",
-    "wind_speed": "13",
-    "wind_dir": "NE",
-    "aqi_value": "42",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
+    "temp": "28",
+    "feels_like": "35",
+    "wind_speed": "4",
+    "wind_dir": "W",
+    "aqi_value": "63",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
     "uv_index": "0.0"
   },
   "alert": {
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "News | Changing tides: Pattaya hotels navigate Thailand's shifting tourism trends",
-    "Chonburi Police Detail Traffic Plan for Tomorrowland 2026 at Wisdom Valley, Including 700 Shuttle Buses and Roadside Parking Ban",
-    "Top National Thailand Stories From the Past Week: Pattaya International Fireworks Festival 2026 a Major Success, and More",
-    "Two Foreign Suspects Arrested in Pattaya Over Banknote Distraction Theft Scam",
-    "Pattaya Open Basketball 2026 Concludes with Over 300,000 Baht in Prize Money, Showing City’s Sports Tourism Ambitions",
-    "HS-PAW - ATR 72-500 - Pattaya Airways"
+    "Pattaya Trains 78 Education Staff to Improve Support for Children with Special Needs",
+    "Pattaya Welcomes 87 Applicants for Fifth Senior Citizens’ School Program",
+    "Pattaya Officials Showcase Naklua’s Local Charm for International Media Promotion",
+    "Pattaya Hosts Third “Pattaya Jaturamit Cup” Football Tournament to Promote Youth Sports",
+    "Monitor lizard safely captured in Banglamung residential village",
+    "Six Chinese men arrested in scam hub raid as fears grow that Pattaya is being targeted by racketeers"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.554,
       38.468,
       38.312,
       38.26,
@@ -157,7 +156,6 @@
       36.925
     ],
     "USD": [
-      33.2649,
       33.2251,
       32.9849,
       32.9203,
@@ -224,7 +222,6 @@
       33.8948
     ],
     "DKK": [
-      5.1579,
       5.1462,
       5.1256,
       5.1186,
@@ -291,7 +288,6 @@
       4.9407
     ],
     "NOK": [
-      3.5637,
       3.5589,
       3.5453,
       3.5414,
@@ -358,7 +354,6 @@
       3.4466
     ],
     "AUD": [
-      23.7548,
       23.7471,
       23.727,
       23.7139,
@@ -431,10 +426,10 @@
       0.4137,
       0.4154,
       0.4143,
-      0.4127
+      0.4127,
+      0.4117
     ],
     "BTC": [
-      2602010,
       2640403,
       2585874,
       2610890,
@@ -464,8 +459,9 @@
       2021588,
       2003347,
       2040232,
-      2023236
+      2019439,
+      2077102
     ]
   },
-  "last_update": "2026-12-01 06:07:07"
+  "last_update": "2026-12-01 18:48:15"
 }
