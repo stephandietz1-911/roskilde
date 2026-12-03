@@ -1,39 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.89",
+    "EUR": "36.92",
     "EUR_trend": "↓",
     "DKK": "4.94",
-    "DKK_trend": "→",
+    "DKK_trend": "↓",
     "NOK": "3.46",
     "NOK_trend": "→",
-    "USD": "33.90",
-    "USD_trend": "↑",
-    "AUD": "22.50",
-    "AUD_trend": "→",
+    "USD": "34.04",
+    "USD_trend": "↓",
+    "AUD": "22.58",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "2,023,878",
+    "BTC": "1,770,857",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "36",
-    "wind_speed": "4",
-    "wind_dir": "NNE",
-    "aqi_value": "64",
+    "temp": "29",
+    "feels_like": "33",
+    "wind_speed": "10",
+    "wind_dir": "ENE",
+    "aqi_value": "61",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.3"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Banglamung Village Headmen Wear Thai Dress at Monthly Meeting to Support UNESCO Bid, Review New Year Checkpoints and Nominee Businesses",
-    "UNESCO Officially Inscribes Chud Thai as Intangible Cultural Heritage of Humanity",
-    "Fruit Vendor’s Honda Wave Stolen from Front of House Near Pattaya Within 10 Minutes of Parking; CCTV Shows Thief",
-    "Pattaya Trains 78 Education Staff to Improve Support for Children with Special Needs"
+    "Avani Pattaya Launches Three-Night Golf Getaway Package",
+    "Thai Police Arrest 20-Year-Old Student After Fatal Shooting at Suphan Buri Mall, Young Pregnant Woman Killed, Child Injured",
+    "International music acts, festivals push demand season to a new peak for Thailand’s hotels",
+    "PTT Awards 146 Scholarships Worth 449,000 Baht to Students and Youth Volunteers in Chonburi",
+    "Thai Supreme Court Sentences Policeman to Three Years and One Month for Fatal Big Bike Zebra Crossing Crash in 2022 That Killed Beloved Doctor",
+    "Chonburi Governor Helps Award Scholarships to 335 Students at Chonradsadornumrung School"
   ],
   "flights": [
     {
@@ -88,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.312,
       38.26,
       38.231,
       38.227,
@@ -151,10 +152,10 @@
       37.386,
       37.177,
       36.925,
-      36.904
+      36.904,
+      36.97
     ],
     "USD": [
-      32.9849,
       32.9203,
       32.8954,
       32.9146,
@@ -217,10 +218,10 @@
       34.0647,
       33.9299,
       33.8948,
-      33.8352
+      33.8352,
+      34.0549
     ],
     "DKK": [
-      5.1256,
       5.1186,
       5.1148,
       5.1141,
@@ -283,10 +284,10 @@
       5.0023,
       4.9744,
       4.9407,
-      4.9378
+      4.9378,
+      4.9469
     ],
     "NOK": [
-      3.5453,
       3.5414,
       3.5484,
       3.5577,
@@ -349,10 +350,10 @@
       3.4882,
       3.4794,
       3.4466,
-      3.4534
+      3.4534,
+      3.4603
     ],
     "AUD": [
-      23.727,
       23.7139,
       23.7327,
       23.7464,
@@ -415,7 +416,8 @@
       22.6034,
       22.6261,
       22.4073,
-      22.4983
+      22.4983,
+      22.5619
     ],
     "RUB": [
       0.4105,
@@ -429,7 +431,6 @@
       0.4099
     ],
     "BTC": [
-      2585874,
       2610890,
       2703185,
       2543448,
@@ -459,8 +460,9 @@
       2040232,
       2019439,
       2024147,
-      2023878
+      2003454,
+      1770857
     ]
   },
-  "last_update": "2026-12-02 17:08:05"
+  "last_update": "2026-12-03 19:35:04"
 }
