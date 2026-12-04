@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.92",
-    "EUR_trend": "↓",
-    "DKK": "4.94",
-    "DKK_trend": "↓",
-    "NOK": "3.46",
-    "NOK_trend": "→",
-    "USD": "34.04",
-    "USD_trend": "↓",
-    "AUD": "22.58",
+    "EUR": "36.61",
+    "EUR_trend": "→",
+    "DKK": "4.90",
+    "DKK_trend": "→",
+    "NOK": "3.43",
+    "NOK_trend": "↓",
+    "USD": "33.84",
+    "USD_trend": "↑",
+    "AUD": "22.41",
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,770,857",
+    "BTC": "1,710,892",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "33",
-    "wind_speed": "10",
+    "temp": "31",
+    "feels_like": "36",
+    "wind_speed": "6",
     "wind_dir": "ENE",
-    "aqi_value": "61",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "aqi_value": "45",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "3.7"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Avani Pattaya Launches Three-Night Golf Getaway Package",
-    "Thai Police Arrest 20-Year-Old Student After Fatal Shooting at Suphan Buri Mall, Young Pregnant Woman Killed, Child Injured",
-    "International music acts, festivals push demand season to a new peak for Thailand’s hotels",
-    "PTT Awards 146 Scholarships Worth 449,000 Baht to Students and Youth Volunteers in Chonburi",
-    "Thai Supreme Court Sentences Policeman to Three Years and One Month for Fatal Big Bike Zebra Crossing Crash in 2022 That Killed Beloved Doctor",
-    "Chonburi Governor Helps Award Scholarships to 335 Students at Chonradsadornumrung School"
+    "Eatali Soi 5: A Friday Night at the Italian Restaurant on Pratumnak Hill, Pattaya",
+    "Make This Year-End Magical at Royal Cliff Hotels Group Pattaya",
+    "Changing Schools Mid-Year at Regents Pattaya",
+    "Multiple Dogs Found Suspectedly Poisoned and Abandoned on Soi Chaiyapreuk in Pattaya, Police Investigating, Reward Offered",
+    "Pattaya Mail December promotion for just 5,000 baht NET with flexible placement",
+    "Woman dies after 20-year-old opens fire at Suphan Buri shopping mall"
   ],
   "flights": [
     {
@@ -153,7 +153,8 @@
       37.177,
       36.925,
       36.904,
-      36.97
+      36.97,
+      36.612
     ],
     "USD": [
       32.9203,
@@ -219,7 +220,8 @@
       33.9299,
       33.8948,
       33.8352,
-      34.0549
+      34.0549,
+      33.8155
     ],
     "DKK": [
       5.1186,
@@ -285,7 +287,8 @@
       4.9744,
       4.9407,
       4.9378,
-      4.9469
+      4.9469,
+      4.899
     ],
     "NOK": [
       3.5414,
@@ -351,7 +354,8 @@
       3.4794,
       3.4466,
       3.4534,
-      3.4603
+      3.4603,
+      3.4291
     ],
     "AUD": [
       23.7139,
@@ -417,7 +421,8 @@
       22.6261,
       22.4073,
       22.4983,
-      22.5619
+      22.5619,
+      22.3749
     ],
     "RUB": [
       0.4105,
@@ -431,7 +436,6 @@
       0.4099
     ],
     "BTC": [
-      2610890,
       2703185,
       2543448,
       2539887,
@@ -461,8 +465,9 @@
       2019439,
       2024147,
       2003454,
-      1770857
+      1789331,
+      1710892
     ]
   },
-  "last_update": "2026-12-03 19:35:04"
+  "last_update": "2026-12-04 15:09:47"
 }
