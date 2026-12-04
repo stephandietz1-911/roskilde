@@ -1,41 +1,41 @@
 {
   "currencies": {
     "EUR": "36.61",
-    "EUR_trend": "→",
+    "EUR_trend": "↓",
     "DKK": "4.90",
-    "DKK_trend": "→",
+    "DKK_trend": "↓",
     "NOK": "3.43",
-    "NOK_trend": "↓",
+    "NOK_trend": "→",
     "USD": "33.84",
-    "USD_trend": "↑",
+    "USD_trend": "↓",
     "AUD": "22.41",
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,710,892",
+    "BTC": "1,718,959",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "36",
-    "wind_speed": "6",
-    "wind_dir": "ENE",
-    "aqi_value": "45",
+    "temp": "26",
+    "feels_like": "32",
+    "wind_speed": "2",
+    "wind_dir": "E",
+    "aqi_value": "41",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "3.7"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "38th Eastern Region and Bangkok Vocational Student Conference Opens at Nong Nooch World Pattaya",
+    "Protecting your Pattaya property: Professional, science-backed pest management for villas and condominiums",
+    "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
     "Eatali Soi 5: A Friday Night at the Italian Restaurant on Pratumnak Hill, Pattaya",
     "Make This Year-End Magical at Royal Cliff Hotels Group Pattaya",
-    "Changing Schools Mid-Year at Regents Pattaya",
-    "Multiple Dogs Found Suspectedly Poisoned and Abandoned on Soi Chaiyapreuk in Pattaya, Police Investigating, Reward Offered",
-    "Pattaya Mail December promotion for just 5,000 baht NET with flexible placement",
-    "Woman dies after 20-year-old opens fire at Suphan Buri shopping mall"
+    "Multiple Dogs Found Suspectedly Poisoned and Abandoned on Soi Chaiyapreuk in Pattaya, Police Investigating, Reward Offered"
   ],
   "flights": [
     {
@@ -154,7 +154,8 @@
       36.925,
       36.904,
       36.97,
-      36.612
+      36.612,
+      36.783
     ],
     "USD": [
       32.9203,
@@ -221,7 +222,8 @@
       33.8948,
       33.8352,
       34.0549,
-      33.8155
+      33.8155,
+      34.0552
     ],
     "DKK": [
       5.1186,
@@ -288,7 +290,8 @@
       4.9407,
       4.9378,
       4.9469,
-      4.899
+      4.899,
+      4.9221
     ],
     "NOK": [
       3.5414,
@@ -355,7 +358,8 @@
       3.4466,
       3.4534,
       3.4603,
-      3.4291
+      3.4291,
+      3.4222
     ],
     "AUD": [
       23.7139,
@@ -422,7 +426,8 @@
       22.4073,
       22.4983,
       22.5619,
-      22.3749
+      22.3749,
+      22.3686
     ],
     "RUB": [
       0.4105,
@@ -466,8 +471,8 @@
       2024147,
       2003454,
       1789331,
-      1710892
+      1718959
     ]
   },
-  "last_update": "2026-12-04 15:09:47"
+  "last_update": "2026-12-04 23:59:21"
 }
