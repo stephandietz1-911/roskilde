@@ -12,17 +12,17 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,447,718",
+    "BTC": "1,482,645",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "34",
-    "wind_speed": "2",
-    "wind_dir": "SW",
-    "aqi_value": "176",
-    "aqi_status": "Unhealthy",
-    "aqi_color": "#ef4444",
+    "temp": "27",
+    "feels_like": "32",
+    "wind_speed": "5",
+    "wind_dir": "WSW",
+    "aqi_value": "79",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
     "uv_index": "0.0"
   },
   "alert": {
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Thailand’s Princess Ubolratana Names Khao Kheow Open Zoo’s New Baby Pygmy Hippo “Moo Cha Su” (Suzy)",
+    "Sanctuary of Truth Hosts Ordination of 271 Novices and Five-Faith Ceremony in Tribute to Thailand’s Beloved King His Royal Majesty King Bhumibol Adulyadej The Great and Queen Mother",
+    "Sriracha Restaurant Marks Father’s Day by Offering Free Southern Thai Food for Eighth Consecutive Year",
+    "Chonburi Officials Join Annual Ceremony Honoring Ah Gong Sua Hu Tai Di at Phanat Nikhom Shrine",
+    "Drunk Security Guard at Pattaya Condo Challenges Foreign Resident to Fight, Follows Woman into Convenience Store; Fired and Arrested",
     "Pattaya after dark becomes a melting pot of cultures, friendships and celebration",
-    "Pattaya completes final inspection of 390-metre Naklua fishing pier",
-    "Chinese Muay Thai coach loses Thai visa after videos criticize country",
-    "Pattaya man in vest accused of threatening residents and demanding money",
-    "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats"
+    "Pattaya completes final inspection of 390-metre Naklua fishing pier"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       2003454,
       1789331,
       1541412,
-      1447718
+      1482645
     ]
   },
-  "last_update": "2026-12-05 22:36:31"
+  "last_update": "2026-12-06 05:28:24"
 }
