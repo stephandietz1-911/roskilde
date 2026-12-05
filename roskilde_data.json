@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.61",
-    "EUR_trend": "↓",
-    "DKK": "4.90",
-    "DKK_trend": "↓",
+    "EUR": "36.80",
+    "EUR_trend": "↑",
+    "DKK": "4.92",
+    "DKK_trend": "→",
     "NOK": "3.43",
     "NOK_trend": "→",
-    "USD": "33.84",
+    "USD": "33.99",
     "USD_trend": "↓",
-    "AUD": "22.41",
-    "AUD_trend": "↑",
+    "AUD": "22.38",
+    "AUD_trend": "→",
     "RUB": "0.41",
-    "RUB_trend": "↓",
-    "BTC": "1,545,799",
+    "RUB_trend": "→",
+    "BTC": "1,509,860",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "30",
+    "temp": "31",
+    "feels_like": "37",
     "wind_speed": "4",
-    "wind_dir": "E",
+    "wind_dir": "NW",
     "aqi_value": "56",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.1"
+    "uv_index": "7.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "38th Eastern Region and Bangkok Vocational Student Conference Opens at Nong Nooch World Pattaya",
-    "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
-    "Eatali Soi 5: A Friday Night at the Italian Restaurant on Pratumnak Hill, Pattaya",
-    "Make This Year-End Magical at Royal Cliff Hotels Group Pattaya",
-    "Multiple Dogs Found Suspectedly Poisoned and Abandoned on Soi Chaiyapreuk in Pattaya, Police Investigating, Reward Offered",
-    "Tomorrowland Releases Full Lineup for Thailand Debut Festival"
+    "Father’s apology follows deadly Suphan Buri mall shooting that shocked families",
+    "Thai textile tourism turns traditional craftsmanship into unique cultural experiences",
+    "100-baht travel deals offer affordable weekday escapes across Thailand",
+    "Thailand expands push for products and cuisine in China’s Fujian province",
+    "Seaplanes promise faster access to Thailand’s remote island destinations",
+    "38th Eastern Region and Bangkok Vocational Student Conference Opens at Nong Nooch World Pattaya"
   ],
   "flights": [
     {
@@ -438,10 +438,10 @@
       0.4143,
       0.4127,
       0.4117,
-      0.4099
+      0.4099,
+      0.4107
     ],
     "BTC": [
-      2703185,
       2543448,
       2539887,
       2539924,
@@ -471,8 +471,9 @@
       2024147,
       2003454,
       1789331,
-      1545799
+      1541412,
+      1509860
     ]
   },
-  "last_update": "2026-12-05 06:46:16"
+  "last_update": "2026-12-05 13:05:33"
 }
