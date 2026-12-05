@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,509,860",
+    "BTC": "1,447,718",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "37",
-    "wind_speed": "4",
-    "wind_dir": "NW",
-    "aqi_value": "56",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "7.0"
+    "temp": "28",
+    "feels_like": "34",
+    "wind_speed": "2",
+    "wind_dir": "SW",
+    "aqi_value": "176",
+    "aqi_status": "Unhealthy",
+    "aqi_color": "#ef4444",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Father’s apology follows deadly Suphan Buri mall shooting that shocked families",
-    "Thai textile tourism turns traditional craftsmanship into unique cultural experiences",
-    "100-baht travel deals offer affordable weekday escapes across Thailand",
-    "Thailand expands push for products and cuisine in China’s Fujian province",
-    "Seaplanes promise faster access to Thailand’s remote island destinations",
-    "38th Eastern Region and Bangkok Vocational Student Conference Opens at Nong Nooch World Pattaya"
+    "Thailand’s Princess Ubolratana Names Khao Kheow Open Zoo’s New Baby Pygmy Hippo “Moo Cha Su” (Suzy)",
+    "Pattaya after dark becomes a melting pot of cultures, friendships and celebration",
+    "Pattaya completes final inspection of 390-metre Naklua fishing pier",
+    "Chinese Muay Thai coach loses Thai visa after videos criticize country",
+    "Pattaya man in vest accused of threatening residents and demanding money",
+    "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       2003454,
       1789331,
       1541412,
-      1509860
+      1447718
     ]
   },
-  "last_update": "2026-12-05 13:05:33"
+  "last_update": "2026-12-05 22:36:31"
 }
