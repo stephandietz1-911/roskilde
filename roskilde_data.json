@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,482,645",
-    "BTC_trend": "↓"
+    "BTC": "1,506,391",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "32",
-    "wind_speed": "5",
-    "wind_dir": "WSW",
-    "aqi_value": "79",
+    "temp": "30",
+    "feels_like": "36",
+    "wind_speed": "6",
+    "wind_dir": "WNW",
+    "aqi_value": "76",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "5.6"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats",
+    "Pattaya officials help injured man get safely home to Jomtien",
+    "Pattaya street food debate grows after Jomtien fruit vendors face fines",
     "Sanctuary of Truth Hosts Ordination of 271 Novices and Five-Faith Ceremony in Tribute to Thailand’s Beloved King His Royal Majesty King Bhumibol Adulyadej The Great and Queen Mother",
     "Sriracha Restaurant Marks Father’s Day by Offering Free Southern Thai Food for Eighth Consecutive Year",
-    "Chonburi Officials Join Annual Ceremony Honoring Ah Gong Sua Hu Tai Di at Phanat Nikhom Shrine",
-    "Drunk Security Guard at Pattaya Condo Challenges Foreign Resident to Fight, Follows Woman into Convenience Store; Fired and Arrested",
-    "Pattaya after dark becomes a melting pot of cultures, friendships and celebration",
-    "Pattaya completes final inspection of 390-metre Naklua fishing pier"
+    "Chonburi Officials Join Annual Ceremony Honoring Ah Gong Sua Hu Tai Di at Phanat Nikhom Shrine"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.26,
       38.231,
       38.227,
       38.306,
@@ -158,7 +157,6 @@
       36.783
     ],
     "USD": [
-      32.9203,
       32.8954,
       32.9146,
       32.875,
@@ -226,7 +224,6 @@
       34.0552
     ],
     "DKK": [
-      5.1186,
       5.1148,
       5.1141,
       5.1247,
@@ -294,7 +291,6 @@
       4.9221
     ],
     "NOK": [
-      3.5414,
       3.5484,
       3.5577,
       3.5808,
@@ -362,7 +358,6 @@
       3.4222
     ],
     "AUD": [
-      23.7139,
       23.7327,
       23.7464,
       23.7512,
@@ -442,7 +437,6 @@
       0.4107
     ],
     "BTC": [
-      2543448,
       2539887,
       2539924,
       2505930,
@@ -472,8 +466,9 @@
       2003454,
       1789331,
       1541412,
-      1482645
+      1462492,
+      1506391
     ]
   },
-  "last_update": "2026-12-06 05:28:24"
+  "last_update": "2026-12-06 10:24:50"
 }
