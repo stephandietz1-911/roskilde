@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,506,391",
+    "BTC": "1,539,215",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "36",
-    "wind_speed": "6",
-    "wind_dir": "WNW",
-    "aqi_value": "76",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "5.6"
+    "temp": "29",
+    "feels_like": "34",
+    "wind_speed": "5",
+    "wind_dir": "SW",
+    "aqi_value": "146",
+    "aqi_status": "Unhealthy",
+    "aqi_color": "#ef4444",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "POLICE ARREST British tourist reportedly arrested over alleged gun incident at Pattaya restaurant",
+    "Who’s playing tonight? BahtBeat connects Pattaya’s live music with its audience",
+    "Skydivers break world record with giant Thai flag in Pattaya",
     "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats",
-    "Pattaya officials help injured man get safely home to Jomtien",
-    "Pattaya street food debate grows after Jomtien fruit vendors face fines",
-    "Sanctuary of Truth Hosts Ordination of 271 Novices and Five-Faith Ceremony in Tribute to Thailand’s Beloved King His Royal Majesty King Bhumibol Adulyadej The Great and Queen Mother",
-    "Sriracha Restaurant Marks Father’s Day by Offering Free Southern Thai Food for Eighth Consecutive Year",
-    "Chonburi Officials Join Annual Ceremony Honoring Ah Gong Sua Hu Tai Di at Phanat Nikhom Shrine"
+    "Foreign tourists lose 48,000 baht in Pattaya hotel booking scam",
+    "Pattaya officials help injured man get safely home to Jomtien"
   ],
   "flights": [
     {
@@ -467,8 +467,8 @@
       1789331,
       1541412,
       1462492,
-      1506391
+      1539215
     ]
   },
-  "last_update": "2026-12-06 10:24:50"
+  "last_update": "2026-12-06 19:22:02"
 }
