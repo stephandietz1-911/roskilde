@@ -12,17 +12,17 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,539,215",
+    "BTC": "1,588,556",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "34",
-    "wind_speed": "5",
-    "wind_dir": "SW",
-    "aqi_value": "146",
-    "aqi_status": "Unhealthy",
-    "aqi_color": "#ef4444",
+    "temp": "27",
+    "feels_like": "32",
+    "wind_speed": "4",
+    "wind_dir": "S",
+    "aqi_value": "61",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
     "uv_index": "0.0"
   },
   "alert": {
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "POLICE ARREST British tourist reportedly arrested over alleged gun incident at Pattaya restaurant",
-    "Who’s playing tonight? BahtBeat connects Pattaya’s live music with its audience",
-    "Skydivers break world record with giant Thai flag in Pattaya",
-    "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats",
-    "Foreign tourists lose 48,000 baht in Pattaya hotel booking scam",
-    "Pattaya officials help injured man get safely home to Jomtien"
+    "Aussie man to face Thai judge over teen’s alleged murder",
+    "Multiple Stray Dogs Found Poisoned, Killed, and Abandoned on Sand Pile Near Soi Sukhumvit Pattaya 68; Police Tracking Suspect Vehicle, Second Major Killing in a Week",
+    "Admissions and denials in Aussie's Thai murder trial - The Advocate",
+    "Brit drug lord arrested by police in Pattaya in an operation linked to the National Crime Agency (NCA)",
+    "British Man Wanted by UK for Alleged Etizolam Production Arrested Near Pattaya After Two Years in Thailand, Denies All Allegations",
+    "Thai Oil Marks 65th Anniversary with Charity Run, Raising 1.5 Million Baht for Six Chonburi Health and Social Welfare Organizations"
   ],
   "flights": [
     {
@@ -467,8 +467,8 @@
       1789331,
       1541412,
       1462492,
-      1539215
+      1588556
     ]
   },
-  "last_update": "2026-12-06 19:22:02"
+  "last_update": "2026-12-07 03:48:06"
 }
