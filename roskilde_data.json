@@ -1,9 +1,9 @@
 {
   "currencies": {
-    "EUR": "36.80",
-    "EUR_trend": "↑",
+    "EUR": "36.78",
+    "EUR_trend": "→",
     "DKK": "4.92",
-    "DKK_trend": "→",
+    "DKK_trend": "↑",
     "NOK": "3.43",
     "NOK_trend": "→",
     "USD": "33.99",
@@ -11,31 +11,31 @@
     "AUD": "22.38",
     "AUD_trend": "→",
     "RUB": "0.41",
-    "RUB_trend": "→",
-    "BTC": "1,588,556",
+    "RUB_trend": "↓",
+    "BTC": "1,595,431",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "32",
-    "wind_speed": "4",
-    "wind_dir": "S",
-    "aqi_value": "61",
+    "temp": "30",
+    "feels_like": "36",
+    "wind_speed": "6",
+    "wind_dir": "SSW",
+    "aqi_value": "55",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "4.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Suphanburi U21 vs Pattaya United U21 live score, H2H and lineups",
+    "Admissions and denials in Aussie's Thai murder trial",
+    "'I am the only victim': Jailhouse letter reveals how Aussie man plans to fight murder claim over teen's death in Thailand",
     "Aussie man to face Thai judge over teen’s alleged murder",
     "Multiple Stray Dogs Found Poisoned, Killed, and Abandoned on Sand Pile Near Soi Sukhumvit Pattaya 68; Police Tracking Suspect Vehicle, Second Major Killing in a Week",
-    "Admissions and denials in Aussie's Thai murder trial - The Advocate",
-    "Brit drug lord arrested by police in Pattaya in an operation linked to the National Crime Agency (NCA)",
-    "British Man Wanted by UK for Alleged Etizolam Production Arrested Near Pattaya After Two Years in Thailand, Denies All Allegations",
-    "Thai Oil Marks 65th Anniversary with Charity Run, Raising 1.5 Million Baht for Six Chonburi Health and Social Welfare Organizations"
+    "Brit drug lord arrested by police in Pattaya in an operation linked to the National Crime Agency (NCA)"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.231,
       38.227,
       38.306,
       38.327,
@@ -157,7 +156,6 @@
       36.783
     ],
     "USD": [
-      32.8954,
       32.9146,
       32.875,
       32.995,
@@ -224,7 +222,6 @@
       34.0552
     ],
     "DKK": [
-      5.1148,
       5.1141,
       5.1247,
       5.1273,
@@ -291,7 +288,6 @@
       4.9221
     ],
     "NOK": [
-      3.5484,
       3.5577,
       3.5808,
       3.5608,
@@ -358,7 +354,6 @@
       3.4222
     ],
     "AUD": [
-      23.7327,
       23.7464,
       23.7512,
       23.7069,
@@ -434,10 +429,10 @@
       0.4127,
       0.4117,
       0.4099,
-      0.4107
+      0.4107,
+      0.409
     ],
     "BTC": [
-      2539887,
       2539924,
       2505930,
       2514663,
@@ -467,8 +462,9 @@
       1789331,
       1541412,
       1462492,
-      1588556
+      1578464,
+      1595431
     ]
   },
-  "last_update": "2026-12-07 03:48:06"
+  "last_update": "2026-12-07 09:15:14"
 }
