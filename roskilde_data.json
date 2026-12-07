@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,595,431",
+    "BTC": "1,624,473",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "36",
-    "wind_speed": "6",
-    "wind_dir": "SSW",
-    "aqi_value": "55",
+    "temp": "28",
+    "feels_like": "35",
+    "wind_speed": "4",
+    "wind_dir": "SW",
+    "aqi_value": "70",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "4.0"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Suphanburi U21 vs Pattaya United U21 live score, H2H and lineups",
-    "Admissions and denials in Aussie's Thai murder trial",
-    "'I am the only victim': Jailhouse letter reveals how Aussie man plans to fight murder claim over teen's death in Thailand",
-    "Aussie man to face Thai judge over teen’s alleged murder",
-    "Multiple Stray Dogs Found Poisoned, Killed, and Abandoned on Sand Pile Near Soi Sukhumvit Pattaya 68; Police Tracking Suspect Vehicle, Second Major Killing in a Week",
-    "Brit drug lord arrested by police in Pattaya in an operation linked to the National Crime Agency (NCA)"
+    "Russians knifed during brawl with motorcyclists",
+    "Top National Thailand Stories From the Past Week: UNESCO Officially Inscribes Chud Thai as Intangible Cultural Heritage of Humanity, and More",
+    "Suspected Spitting Incident Sparks Dispute in Pattaya: Two Russian Men Beaten, One Nearly Has Wrist Severed",
+    "December 2026: Overview of the Pattaya Condominium Market by AMS",
+    "Two Russians attacked after alleged spitting at Pattaya noodle shop",
+    "LET’S CLEAN UP & GIVE BACK IN PATTAYA!"
   ],
   "flights": [
     {
@@ -463,8 +463,8 @@
       1541412,
       1462492,
       1578464,
-      1595431
+      1624473
     ]
   },
-  "last_update": "2026-12-07 09:15:14"
+  "last_update": "2026-12-07 18:43:40"
 }
