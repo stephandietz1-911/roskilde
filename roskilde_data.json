@@ -12,30 +12,30 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,586,952",
-    "BTC_trend": "↓"
+    "BTC": "1,621,349",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "35",
-    "wind_speed": "6",
-    "wind_dir": "SSW",
-    "aqi_value": "48",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "1.2"
+    "temp": "28",
+    "feels_like": "34",
+    "wind_speed": "4",
+    "wind_dir": "NE",
+    "aqi_value": "71",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Accused Aussie faces court over murder of Thai teen",
-    "British trio arrested over alleged armed robbery of friend at Pattaya cannabis shop",
-    "Pattaya speedboat touts brawl at Bali Hai Pier in suspected fight over customers",
-    "Australian man goes on trial in Pattaya suitcase murder case",
-    "Teen's father learned of suitcase death on social media",
-    "Three British Men Arrested in Phuket and Pattaya Area Over Rolex Robbery Case"
+    "Man goes on trial accused of murdering teen in Thai tourist resort",
+    "Pattaya court examines witnesses in Thai teenager murder case against Australian",
+    "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
+    "Used condoms found near Pattaya beach prompt calls for nighttime patrols",
+    "Thailand Advances Festival Economy Through World-Class Year-End Events",
+    "Pattaya Police Arrest Driver in Case of 10 Dogs Drugged and Dumped Near Jomtien Condo Site; Charged with Animal Cruelty"
   ],
   "flights": [
     {
@@ -464,8 +464,8 @@
       1462492,
       1578464,
       1605024,
-      1586952
+      1621349
     ]
   },
-  "last_update": "2026-12-08 07:48:20"
+  "last_update": "2026-12-08 18:38:41"
 }
