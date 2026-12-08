@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.78",
-    "EUR_trend": "→",
+    "EUR": "36.80",
+    "EUR_trend": "↑",
     "DKK": "4.92",
-    "DKK_trend": "↑",
-    "NOK": "3.43",
+    "DKK_trend": "→",
+    "NOK": "3.42",
     "NOK_trend": "→",
-    "USD": "33.99",
-    "USD_trend": "↓",
-    "AUD": "22.38",
-    "AUD_trend": "→",
+    "USD": "33.86",
+    "USD_trend": "→",
+    "AUD": "22.30",
+    "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,624,473",
-    "BTC_trend": "↑"
+    "BTC": "1,586,952",
+    "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "28",
+    "temp": "29",
     "feels_like": "35",
-    "wind_speed": "4",
-    "wind_dir": "SW",
-    "aqi_value": "70",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "wind_speed": "6",
+    "wind_dir": "SSW",
+    "aqi_value": "48",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "1.2"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Russians knifed during brawl with motorcyclists",
-    "Top National Thailand Stories From the Past Week: UNESCO Officially Inscribes Chud Thai as Intangible Cultural Heritage of Humanity, and More",
-    "Suspected Spitting Incident Sparks Dispute in Pattaya: Two Russian Men Beaten, One Nearly Has Wrist Severed",
-    "December 2026: Overview of the Pattaya Condominium Market by AMS",
-    "Two Russians attacked after alleged spitting at Pattaya noodle shop",
-    "LET’S CLEAN UP & GIVE BACK IN PATTAYA!"
+    "Accused Aussie faces court over murder of Thai teen",
+    "British trio arrested over alleged armed robbery of friend at Pattaya cannabis shop",
+    "Pattaya speedboat touts brawl at Bali Hai Pier in suspected fight over customers",
+    "Australian man goes on trial in Pattaya suitcase murder case",
+    "Teen's father learned of suitcase death on social media",
+    "Three British Men Arrested in Phuket and Pattaya Area Over Rolex Robbery Case"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.227,
       38.306,
       38.327,
       38.329,
@@ -153,10 +152,10 @@
       36.904,
       36.97,
       36.612,
+      36.783,
       36.783
     ],
     "USD": [
-      32.9146,
       32.875,
       32.995,
       33.065,
@@ -219,10 +218,10 @@
       33.8352,
       34.0549,
       33.8155,
-      34.0552
+      34.0552,
+      33.8546
     ],
     "DKK": [
-      5.1141,
       5.1247,
       5.1273,
       5.1278,
@@ -285,10 +284,10 @@
       4.9378,
       4.9469,
       4.899,
-      4.9221
+      4.9221,
+      4.9219
     ],
     "NOK": [
-      3.5577,
       3.5808,
       3.5608,
       3.5554,
@@ -351,10 +350,10 @@
       3.4534,
       3.4603,
       3.4291,
-      3.4222
+      3.4222,
+      3.4236
     ],
     "AUD": [
-      23.7464,
       23.7512,
       23.7069,
       23.717,
@@ -417,7 +416,8 @@
       22.4983,
       22.5619,
       22.3749,
-      22.3686
+      22.3686,
+      22.3171
     ],
     "RUB": [
       0.4105,
@@ -430,10 +430,10 @@
       0.4117,
       0.4099,
       0.4107,
-      0.409
+      0.409,
+      0.407
     ],
     "BTC": [
-      2539924,
       2505930,
       2514663,
       2477916,
@@ -463,8 +463,9 @@
       1541412,
       1462492,
       1578464,
-      1624473
+      1605024,
+      1586952
     ]
   },
-  "last_update": "2026-12-07 18:43:40"
+  "last_update": "2026-12-08 07:48:20"
 }
