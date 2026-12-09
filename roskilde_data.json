@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.80",
+    "EUR": "36.76",
     "EUR_trend": "↑",
     "DKK": "4.92",
     "DKK_trend": "→",
-    "NOK": "3.42",
+    "NOK": "3.43",
     "NOK_trend": "→",
-    "USD": "33.86",
+    "USD": "33.85",
     "USD_trend": "→",
-    "AUD": "22.30",
-    "AUD_trend": "↑",
+    "AUD": "22.26",
+    "AUD_trend": "↓",
     "RUB": "0.41",
-    "RUB_trend": "↓",
-    "BTC": "1,609,440",
+    "RUB_trend": "↑",
+    "BTC": "1,633,995",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "33",
-    "wind_speed": "3",
-    "wind_dir": "SE",
-    "aqi_value": "53",
+    "temp": "30",
+    "feels_like": "37",
+    "wind_speed": "9",
+    "wind_dir": "W",
+    "aqi_value": "60",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "5.7"
   },
   "alert": {
     "active": true,
-    "message": "⚠️ OFFICIAL WARNING: Thailand weather alert covers eastern provinces before heavy southern rain"
+    "message": "⚠️ OFFICIAL WARNING: Upper Thailand faces storms Dec 9–11 with heavy rain likely in South Dec..."
   },
   "news": [
+    "Thai teen murder accused insists: ‘Someone messed with the body’",
+    "‘I get flashbacks’: Accused Aussie killer’s bizarre Covid claim in court outburst",
     "Nong Nooch Pattaya Welcomes Fifth Elephant Calf of 2026, Names New Arrival “Som-O”",
-    "Father Testifies in Pattaya Murder Trial",
-    "Thai teen may have been alive when put in suitcase, police say as trial begins",
-    "Thai teenager's father appeals for justice in Pattaya murder case against Australian",
     "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
-    "Used condoms found near Pattaya beach prompt calls for nighttime patrols"
+    "Father Testifies in Pattaya Murder Trial",
+    "Thai teen may have been alive when put in suitcase, police say as trial begins"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.306,
       38.327,
       38.329,
       38.407,
@@ -157,7 +156,6 @@
       36.725
     ],
     "USD": [
-      32.875,
       32.995,
       33.065,
       33.2499,
@@ -224,7 +222,6 @@
       33.8604
     ],
     "DKK": [
-      5.1247,
       5.1273,
       5.1278,
       5.1379,
@@ -291,7 +288,6 @@
       4.9138
     ],
     "NOK": [
-      3.5808,
       3.5608,
       3.5554,
       3.5671,
@@ -358,7 +354,6 @@
       3.4337
     ],
     "AUD": [
-      23.7512,
       23.7069,
       23.717,
       23.7051,
@@ -436,10 +431,10 @@
       0.4099,
       0.4107,
       0.409,
-      0.407
+      0.407,
+      0.4082
     ],
     "BTC": [
-      2505930,
       2514663,
       2477916,
       2497967,
@@ -469,8 +464,9 @@
       1462492,
       1578464,
       1605024,
-      1609440
+      1600641,
+      1633995
     ]
   },
-  "last_update": "2026-12-09 05:38:18"
+  "last_update": "2026-12-09 14:09:50"
 }
