@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.76",
+    "EUR": "36.85",
     "EUR_trend": "↓",
-    "DKK": "4.92",
-    "DKK_trend": "↓",
-    "NOK": "3.43",
-    "NOK_trend": "↓",
-    "USD": "33.85",
+    "DKK": "4.93",
+    "DKK_trend": "↑",
+    "NOK": "3.44",
+    "NOK_trend": "↑",
+    "USD": "33.87",
     "USD_trend": "↓",
-    "AUD": "22.26",
-    "AUD_trend": "↓",
+    "AUD": "22.34",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,700,213",
-    "BTC_trend": "↑"
+    "BTC": "1,619,259",
+    "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "32",
-    "wind_speed": "7",
-    "wind_dir": "NW",
-    "aqi_value": "76",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "temp": "28",
+    "feels_like": "35",
+    "wind_speed": "2",
+    "wind_dir": "E",
+    "aqi_value": "131",
+    "aqi_status": "Unhealthy",
+    "aqi_color": "#ef4444",
+    "uv_index": "0.3"
   },
   "alert": {
     "active": true,
-    "message": "⚠️ OFFICIAL WARNING: Upper Thailand faces storms Dec 9–11 with heavy rain likely in South Dec..."
+    "message": "⚠️ OFFICIAL WARNING: Thailand warned of thunderstorms and strong winds as new cold surge arri..."
   },
   "news": [
-    "Pattaya City Clerk Appointed to Thailand’s National Alcohol Control Committee Giving Pattaya a Direct Rep in Discussions About Nationwide Alcohol Policy Proposals",
-    "Court examines witnesses in Pattaya body-in-suitcase murder case against Australian",
-    "Simon Peter Carman, Alleged “Suitcase Killer” on Trial in Pattaya Continues to Plead Not Guilty to Most Charges, Testifies in His Own Defense",
-    "Uniwance Thailand Holds 4th Annual Bangsaen Beach Cleanup with 50 Employees, Collects 54 kg of Trash",
-    "Pattaya Takes the Lead in Green Technology as Battery-Swap Motorcycles Go to Work",
-    "Fresh details emerge in Thai teen's alleged murder case"
+    "Pattaya Partners with ITIC to Share Live CCTV Traffic Data and Improve Smart Traffic Management",
+    "Pattaya Deputy Mayor Joins December Business and Tourism Networking Meeting",
+    "Pattaya Police Arrest Two Women, One Transgender, For Alleged Valuable Necklace Snatching from Foreign Tourists, One Was Already on Bail in Prior Stolen Rolex Case",
+    "One Cambodian Man Dies, Another Seriously Injured After Motorbike Rider Loses Control and Hits Utility Pole in Pattaya",
+    "Man mysteriously disappears after walking into sea off Jomtien Beach",
+    "Murder-accused Simon Carman describes fight with Thai teen"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.327,
       38.329,
       38.407,
       38.419,
@@ -157,7 +156,6 @@
       36.861
     ],
     "USD": [
-      32.995,
       33.065,
       33.2499,
       33.2949,
@@ -224,7 +222,6 @@
       33.8796
     ],
     "DKK": [
-      5.1273,
       5.1278,
       5.1379,
       5.1395,
@@ -291,7 +288,6 @@
       4.9318
     ],
     "NOK": [
-      3.5608,
       3.5554,
       3.5671,
       3.5623,
@@ -358,7 +354,6 @@
       3.444
     ],
     "AUD": [
-      23.7069,
       23.717,
       23.7051,
       23.7242,
@@ -437,10 +432,10 @@
       0.4107,
       0.409,
       0.407,
-      0.4082
+      0.4082,
+      0.4101
     ],
     "BTC": [
-      2514663,
       2477916,
       2497967,
       2416655,
@@ -470,8 +465,9 @@
       1578464,
       1605024,
       1600641,
-      1700213
+      1706387,
+      1619259
     ]
   },
-  "last_update": "2026-12-10 05:25:49"
+  "last_update": "2026-12-10 17:38:24"
 }
