@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.85",
+    "EUR": "36.74",
     "EUR_trend": "↓",
-    "DKK": "4.93",
-    "DKK_trend": "↑",
+    "DKK": "4.92",
+    "DKK_trend": "→",
     "NOK": "3.44",
-    "NOK_trend": "↑",
-    "USD": "33.87",
-    "USD_trend": "↓",
-    "AUD": "22.34",
-    "AUD_trend": "↑",
+    "NOK_trend": "↓",
+    "USD": "33.95",
+    "USD_trend": "↑",
+    "AUD": "22.26",
+    "AUD_trend": "↓",
     "RUB": "0.41",
-    "RUB_trend": "↑",
-    "BTC": "1,619,259",
+    "RUB_trend": "→",
+    "BTC": "1,586,655",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "35",
-    "wind_speed": "2",
-    "wind_dir": "E",
-    "aqi_value": "131",
-    "aqi_status": "Unhealthy",
-    "aqi_color": "#ef4444",
-    "uv_index": "0.3"
+    "temp": "31",
+    "feels_like": "38",
+    "wind_speed": "6",
+    "wind_dir": "NNW",
+    "aqi_value": "64",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "6.2"
   },
   "alert": {
-    "active": true,
-    "message": "⚠️ OFFICIAL WARNING: Thailand warned of thunderstorms and strong winds as new cold surge arri..."
+    "active": false,
+    "message": ""
   },
   "news": [
-    "Pattaya Partners with ITIC to Share Live CCTV Traffic Data and Improve Smart Traffic Management",
-    "Pattaya Deputy Mayor Joins December Business and Tourism Networking Meeting",
-    "Pattaya Police Arrest Two Women, One Transgender, For Alleged Valuable Necklace Snatching from Foreign Tourists, One Was Already on Bail in Prior Stolen Rolex Case",
-    "One Cambodian Man Dies, Another Seriously Injured After Motorbike Rider Loses Control and Hits Utility Pole in Pattaya",
-    "Man mysteriously disappears after walking into sea off Jomtien Beach",
-    "Murder-accused Simon Carman describes fight with Thai teen"
+    "‘Put her body in a quiet place’: Accused Aussie killer’s private notes revealed at Thai suitcase murder trial",
+    "More than 20 Indian tourists report Tomorrowland ticket scam in Pattaya",
+    "Lions Club Pattaya-Sattahip Prepares for Second Charity Petanque Tournament in Sattahip",
+    "What Really Happened In The Pattaya Suitcase Trial",
+    "Ban Thai 100 Pillars Cultural Centre in Takhian Tia Prepares Community Businesses for Creative OTOP Tourism",
+    "More Than 20 Indian Tourists File Complaint at Pattaya Police Stations After Paying Over 50,000 Baht Each for Tomorrowland Tickets That Never Arrived"
   ],
   "flights": [
     {
@@ -153,7 +153,8 @@
       36.783,
       36.783,
       36.725,
-      36.861
+      36.861,
+      36.766
     ],
     "USD": [
       33.065,
@@ -219,7 +220,8 @@
       34.0552,
       33.8546,
       33.8604,
-      33.8796
+      33.8796,
+      33.8701
     ],
     "DKK": [
       5.1278,
@@ -285,7 +287,8 @@
       4.9221,
       4.9219,
       4.9138,
-      4.9318
+      4.9318,
+      4.9192
     ],
     "NOK": [
       3.5554,
@@ -351,7 +354,8 @@
       3.4222,
       3.4236,
       3.4337,
-      3.444
+      3.444,
+      3.4529
     ],
     "AUD": [
       23.717,
@@ -417,7 +421,8 @@
       22.3686,
       22.3171,
       22.2738,
-      22.3305
+      22.3305,
+      22.3013
     ],
     "RUB": [
       0.4105,
@@ -433,10 +438,10 @@
       0.409,
       0.407,
       0.4082,
-      0.4101
+      0.4101,
+      0.4108
     ],
     "BTC": [
-      2477916,
       2497967,
       2416655,
       2317715,
@@ -466,8 +471,9 @@
       1605024,
       1600641,
       1706387,
-      1619259
+      1598755,
+      1586655
     ]
   },
-  "last_update": "2026-12-10 17:38:24"
+  "last_update": "2026-12-11 10:52:55"
 }
