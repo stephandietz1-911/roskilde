@@ -1,41 +1,41 @@
 {
   "currencies": {
     "EUR": "36.74",
-    "EUR_trend": "↓",
+    "EUR_trend": "→",
     "DKK": "4.92",
     "DKK_trend": "→",
     "NOK": "3.44",
-    "NOK_trend": "↓",
+    "NOK_trend": "↑",
     "USD": "33.95",
-    "USD_trend": "↑",
+    "USD_trend": "↓",
     "AUD": "22.26",
-    "AUD_trend": "↓",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,586,655",
+    "BTC": "1,584,391",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "38",
-    "wind_speed": "6",
-    "wind_dir": "NNW",
-    "aqi_value": "64",
+    "temp": "26",
+    "feels_like": "32",
+    "wind_speed": "2",
+    "wind_dir": "E",
+    "aqi_value": "57",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "6.2"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "‘Put her body in a quiet place’: Accused Aussie killer’s private notes revealed at Thai suitcase murder trial",
-    "More than 20 Indian tourists report Tomorrowland ticket scam in Pattaya",
-    "Lions Club Pattaya-Sattahip Prepares for Second Charity Petanque Tournament in Sattahip",
-    "What Really Happened In The Pattaya Suitcase Trial",
-    "Ban Thai 100 Pillars Cultural Centre in Takhian Tia Prepares Community Businesses for Creative OTOP Tourism",
-    "More Than 20 Indian Tourists File Complaint at Pattaya Police Stations After Paying Over 50,000 Baht Each for Tomorrowland Tickets That Never Arrived"
+    "Overstaying Korean Man Arrested After Woman’s Decomposing Body Found in 30th-Floor Pattaya Condo; He Claims She Overdosed, Police Disagree, Cite Interpol Red Notice, Signs of a Struggle, and Prior Assault Case",
+    "Father Ray Special Education School in Pattaya Holds Fifth Ratchaphruek Games to Promote Health and Learning Beyond the Classroom",
+    "Tomorrowland Thailand 2026 Welcomes Thai and International Festivalgoers on Opening Day in Pattaya",
+    "Korean man detained after woman’s body found in Pattaya condo",
+    "Festivalgoers left without tickets for Tomorrowland Thailand",
+    "Tomorrowland Thailand 2026 Marks Histroric First Full-Scale Festival in Asia"
   ],
   "flights": [
     {
@@ -154,7 +154,8 @@
       36.783,
       36.725,
       36.861,
-      36.766
+      36.766,
+      36.745
     ],
     "USD": [
       33.065,
@@ -221,7 +222,8 @@
       33.8546,
       33.8604,
       33.8796,
-      33.8701
+      33.8701,
+      33.9603
     ],
     "DKK": [
       5.1278,
@@ -288,7 +290,8 @@
       4.9219,
       4.9138,
       4.9318,
-      4.9192
+      4.9192,
+      4.9157
     ],
     "NOK": [
       3.5554,
@@ -355,7 +358,8 @@
       3.4236,
       3.4337,
       3.444,
-      3.4529
+      3.4529,
+      3.4258
     ],
     "AUD": [
       23.717,
@@ -422,7 +426,8 @@
       22.3171,
       22.2738,
       22.3305,
-      22.3013
+      22.3013,
+      22.1877
     ],
     "RUB": [
       0.4105,
@@ -472,8 +477,8 @@
       1600641,
       1706387,
       1598755,
-      1586655
+      1584391
     ]
   },
-  "last_update": "2026-12-11 10:52:55"
+  "last_update": "2026-12-12 03:27:52"
 }
