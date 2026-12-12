@@ -1,26 +1,26 @@
 {
   "currencies": {
-    "EUR": "36.74",
-    "EUR_trend": "→",
-    "DKK": "4.92",
+    "EUR": "36.67",
+    "EUR_trend": "↓",
+    "DKK": "4.91",
     "DKK_trend": "→",
-    "NOK": "3.44",
-    "NOK_trend": "↑",
-    "USD": "33.95",
-    "USD_trend": "↓",
-    "AUD": "22.26",
-    "AUD_trend": "↑",
+    "NOK": "3.41",
+    "NOK_trend": "↓",
+    "USD": "33.96",
+    "USD_trend": "→",
+    "AUD": "22.16",
+    "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,584,391",
-    "BTC_trend": "↓"
+    "BTC": "1,620,411",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "32",
-    "wind_speed": "2",
-    "wind_dir": "E",
-    "aqi_value": "57",
+    "temp": "32",
+    "feels_like": "37",
+    "wind_speed": "15",
+    "wind_dir": "SW",
+    "aqi_value": "99",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Overstaying Korean Man Arrested After Woman’s Decomposing Body Found in 30th-Floor Pattaya Condo; He Claims She Overdosed, Police Disagree, Cite Interpol Red Notice, Signs of a Struggle, and Prior Assault Case",
-    "Father Ray Special Education School in Pattaya Holds Fifth Ratchaphruek Games to Promote Health and Learning Beyond the Classroom",
-    "Tomorrowland Thailand 2026 Welcomes Thai and International Festivalgoers on Opening Day in Pattaya",
-    "Korean man detained after woman’s body found in Pattaya condo",
-    "Festivalgoers left without tickets for Tomorrowland Thailand",
-    "Tomorrowland Thailand 2026 Marks Histroric First Full-Scale Festival in Asia"
+    "Thai teen murder accused says she 'fell into suitcase'",
+    "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
+    "Decomposed Body of Korean Woman Found in Pattaya Condo... Man Who Stayed With Her for Two Weeks Arrested",
+    "South Korean man detained over woman's death at luxury Pattaya condo",
+    "Tomorrowland Thailand makes its historic debut in Asia in Pattaya with Martin Garrix headlining the first MainStage night",
+    "Tomorrowland tests Thailand's mega-event ambitions"
   ],
   "flights": [
     {
@@ -447,7 +447,6 @@
       0.4108
     ],
     "BTC": [
-      2497967,
       2416655,
       2317715,
       2175441,
@@ -477,8 +476,9 @@
       1600641,
       1706387,
       1598755,
-      1584391
+      1597034,
+      1620411
     ]
   },
-  "last_update": "2026-12-12 03:27:52"
+  "last_update": "2026-12-12 17:41:55"
 }
