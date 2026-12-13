@@ -12,30 +12,30 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,629,504",
+    "BTC": "1,624,411",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "36",
-    "wind_speed": "6",
-    "wind_dir": "NNW",
-    "aqi_value": "54",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "3.8"
+    "temp": "27",
+    "feels_like": "34",
+    "wind_speed": "2",
+    "wind_dir": "E",
+    "aqi_value": "35",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Korean Woman Found Dead in Pattaya Condo; Korean Man Arrested",
-    "Thailand Makes History with the Debut of Tomorrowland Thailand 2026",
-    "Korean Woman in Her 30s Found Dead at Luxury Condo in Pattaya... Korean Man in His 20s Who Fled Arrested",
-    "Pattaya Murder — South Korean Man Arrested After Woman Found Dead in Condo",
-    "Woman Believed to Be Korean Found Dead in Pattaya Condo; Korean Man in His 20s Arrested",
-    "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl"
+    "Tomorrowland Thailand 2026 Reflects Policy Continuity Across Successive Administrations",
+    "Pattaya Police and Tourist Police Detain Nine Foreigners on Walking Street: Five Indians Overstaying, One for More Than Seven Years, and Four Myanmar Nationals",
+    "Pattaya United – Uttaradit – live · stream · lineups | Thai League 2 | All Football",
+    "Dutch Tourist Files Complaint After Paying 10,000 Baht for Herbal Miracle Weight-Loss Products Sold by Man Claiming to Be Afghan in Pattaya",
+    "Tomorrowland Thailand 2026 Draws Crowds on Final Day as Local Vendors and Motorcycle Taxi Drivers Benefit",
+    "Thai court to rule next year in trial of an Australian man accused of killing a teenage girl"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       1598755,
       1597034,
       1619864,
-      1629504
+      1624411
     ]
   },
-  "last_update": "2026-12-13 09:21:28"
+  "last_update": "2026-12-13 23:25:11"
 }
