@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.65",
+    "EUR": "36.62",
     "EUR_trend": "↓",
     "DKK": "4.90",
     "DKK_trend": "↓",
-    "NOK": "3.41",
-    "NOK_trend": "↓",
-    "USD": "33.96",
+    "NOK": "3.39",
+    "NOK_trend": "→",
+    "USD": "34.06",
     "USD_trend": "→",
-    "AUD": "22.16",
+    "AUD": "22.04",
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,617,827",
+    "BTC": "1,546,743",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "33",
-    "feels_like": "38",
-    "wind_speed": "10",
-    "wind_dir": "E",
-    "aqi_value": "56",
+    "temp": "29",
+    "feels_like": "35",
+    "wind_speed": "7",
+    "wind_dir": "N",
+    "aqi_value": "53",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "6.5"
+    "uv_index": "4.1"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Korean man arrested after two weeks with woman's body in Pattaya",
-    "South Korean man arrested after woman's decomposing body found in Pattaya condo, Asia News",
-    "‘Tomorrowland Thailand 2026’ boosts Pattaya economy as 150,000 attend festival",
-    "South Korean woman found dead in Pattaya condo",
-    "Two Weeks with Woman's Body in Luxury Pattaya Condo... South Korean Man's Chilling 'Mugshot'",
-    "Two teenage students killed in motorcycle crash into roadside drain in Pattaya"
+    "Woman killed, three injured in pickup crash on Pattaya-bound Sukhumvit Road",
+    "Aperçu Pattaya City vs Siam Navy, Coupe de la Thai League 3 Finale",
+    "Korean Man Held in Pattaya After Living Two Weeks With Woman's Body",
+    "Pattaya Develops Five-Year Environmental Master Plan to Address Waste, Wastewater, and Coastal Conservation",
+    "Pattaya to Host 23rd International Credit Union Day",
+    "Pattaya City Holds Preparatory Meeting for New Year’s Countdown Festival 2027, Plans Security, Traffic Closures on December 31st and Koh Larn Celebrations"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.419,
       38.361,
       38.237,
       38.225,
@@ -153,10 +152,10 @@
       36.725,
       36.861,
       36.766,
-      36.745
+      36.745,
+      36.628
     ],
     "USD": [
-      33.2949,
       33.2504,
       33.3046,
       33.3551,
@@ -219,10 +218,10 @@
       33.8604,
       33.8796,
       33.8701,
-      33.9603
+      33.9603,
+      34.0599
     ],
     "DKK": [
-      5.1395,
       5.1316,
       5.1151,
       5.1134,
@@ -285,10 +284,10 @@
       4.9138,
       4.9318,
       4.9192,
-      4.9157
+      4.9157,
+      4.8998
     ],
     "NOK": [
-      3.5623,
       3.5557,
       3.5323,
       3.5362,
@@ -351,10 +350,10 @@
       3.4337,
       3.444,
       3.4529,
-      3.4258
+      3.4258,
+      3.4011
     ],
     "AUD": [
-      23.7242,
       23.7148,
       23.6923,
       23.7496,
@@ -417,7 +416,8 @@
       22.2738,
       22.3305,
       22.3013,
-      22.1877
+      22.1877,
+      22.0877
     ],
     "RUB": [
       0.4105,
@@ -435,10 +435,10 @@
       0.4082,
       0.4101,
       0.4108,
-      0.4102
+      0.4102,
+      0.4097
     ],
     "BTC": [
-      2175441,
       2215395,
       2197539,
       2194300,
@@ -468,8 +468,9 @@
       1597034,
       1619864,
       1619229,
-      1617827
+      1556893,
+      1546743
     ]
   },
-  "last_update": "2026-12-14 13:37:32"
+  "last_update": "2026-12-15 09:45:33"
 }
