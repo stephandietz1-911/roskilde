@@ -1,41 +1,41 @@
 {
   "currencies": {
     "EUR": "36.62",
-    "EUR_trend": "↓",
+    "EUR_trend": "↑",
     "DKK": "4.90",
-    "DKK_trend": "↓",
+    "DKK_trend": "↑",
     "NOK": "3.39",
-    "NOK_trend": "→",
+    "NOK_trend": "↑",
     "USD": "34.06",
-    "USD_trend": "→",
+    "USD_trend": "↑",
     "AUD": "22.04",
-    "AUD_trend": "↓",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,546,743",
+    "BTC": "1,534,053",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "35",
-    "wind_speed": "7",
-    "wind_dir": "N",
-    "aqi_value": "53",
+    "temp": "26",
+    "feels_like": "32",
+    "wind_speed": "5",
+    "wind_dir": "NE",
+    "aqi_value": "59",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "4.1"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Woman killed, three injured in pickup crash on Pattaya-bound Sukhumvit Road",
-    "Aperçu Pattaya City vs Siam Navy, Coupe de la Thai League 3 Finale",
-    "Korean Man Held in Pattaya After Living Two Weeks With Woman's Body",
-    "Pattaya Develops Five-Year Environmental Master Plan to Address Waste, Wastewater, and Coastal Conservation",
-    "Pattaya to Host 23rd International Credit Union Day",
-    "Pattaya City Holds Preparatory Meeting for New Year’s Countdown Festival 2027, Plans Security, Traffic Closures on December 31st and Koh Larn Celebrations"
+    "Fitz Club elevates Pattaya on the global tennis stage",
+    "Heavy Rain Floods Pattaya Roads During Rare December Dinner Time Storm, Submerging Motorcycles and Stalling Cars",
+    "Bolt Thailand Introduces Free In-trip Accident Insurance Protection on Every Trip",
+    "Free Pop-up Comedy Improv Show This Saturday, December 19th, in Jomtien",
+    "Pattaya Prepares 18th Naklua Walk and Eat Festival This Month with 187 Vendors and Enhanced Fire Safety Measures",
+    "Primary Academic Excellence: Beyond the Textbook | Regents Pattaya"
   ],
   "flights": [
     {
@@ -153,7 +153,8 @@
       36.861,
       36.766,
       36.745,
-      36.628
+      36.628,
+      36.46
     ],
     "USD": [
       33.2504,
@@ -219,7 +220,8 @@
       33.8796,
       33.8701,
       33.9603,
-      34.0599
+      34.0599,
+      33.97
     ],
     "DKK": [
       5.1316,
@@ -285,7 +287,8 @@
       4.9318,
       4.9192,
       4.9157,
-      4.8998
+      4.8998,
+      4.8771
     ],
     "NOK": [
       3.5557,
@@ -351,7 +354,8 @@
       3.444,
       3.4529,
       3.4258,
-      3.4011
+      3.4011,
+      3.3619
     ],
     "AUD": [
       23.7148,
@@ -417,7 +421,8 @@
       22.3305,
       22.3013,
       22.1877,
-      22.0877
+      22.0877,
+      21.8834
     ],
     "RUB": [
       0.4105,
@@ -469,8 +474,8 @@
       1619864,
       1619229,
       1556893,
-      1546743
+      1534053
     ]
   },
-  "last_update": "2026-12-15 09:45:33"
+  "last_update": "2026-12-16 05:38:53"
 }
