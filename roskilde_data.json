@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.62",
+    "EUR": "36.52",
     "EUR_trend": "↑",
-    "DKK": "4.90",
-    "DKK_trend": "↑",
-    "NOK": "3.39",
-    "NOK_trend": "↑",
-    "USD": "34.06",
-    "USD_trend": "↑",
-    "AUD": "22.04",
-    "AUD_trend": "↑",
+    "DKK": "4.88",
+    "DKK_trend": "→",
+    "NOK": "3.36",
+    "NOK_trend": "→",
+    "USD": "33.96",
+    "USD_trend": "→",
+    "AUD": "21.87",
+    "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,534,053",
+    "BTC": "1,488,920",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "32",
-    "wind_speed": "5",
-    "wind_dir": "NE",
-    "aqi_value": "59",
+    "temp": "30",
+    "feels_like": "35",
+    "wind_speed": "9",
+    "wind_dir": "WSW",
+    "aqi_value": "82",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "1.3"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Foreigner chased in Pattaya after car drags songthaew driver",
+    "Tomorrowland Pattaya debut generates over 5 billion baht, TAT says",
     "Fitz Club elevates Pattaya on the global tennis stage",
-    "Heavy Rain Floods Pattaya Roads During Rare December Dinner Time Storm, Submerging Motorcycles and Stalling Cars",
-    "Bolt Thailand Introduces Free In-trip Accident Insurance Protection on Every Trip",
-    "Free Pop-up Comedy Improv Show This Saturday, December 19th, in Jomtien",
-    "Pattaya Prepares 18th Naklua Walk and Eat Festival This Month with 187 Vendors and Enhanced Fire Safety Measures",
-    "Primary Academic Excellence: Beyond the Textbook | Regents Pattaya"
+    "Pattaya discusses venue arrangements for next year’s Burapa Bike Week",
+    "Jomtien vendor fined for selling fried bananas on public road",
+    "Heavy Rain Floods Pattaya Roads During Rare December Dinner Time Storm, Submerging Motorcycles and Stalling Cars"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.361,
       38.237,
       38.225,
       38.187,
@@ -157,7 +156,6 @@
       36.46
     ],
     "USD": [
-      33.2504,
       33.3046,
       33.3551,
       33.235,
@@ -224,7 +222,6 @@
       33.97
     ],
     "DKK": [
-      5.1316,
       5.1151,
       5.1134,
       5.1083,
@@ -291,7 +288,6 @@
       4.8771
     ],
     "NOK": [
-      3.5557,
       3.5323,
       3.5362,
       3.5316,
@@ -358,7 +354,6 @@
       3.3619
     ],
     "AUD": [
-      23.7148,
       23.6923,
       23.7496,
       23.7216,
@@ -444,7 +439,6 @@
       0.4097
     ],
     "BTC": [
-      2215395,
       2197539,
       2194300,
       2140092,
@@ -474,8 +468,9 @@
       1619864,
       1619229,
       1556893,
-      1534053
+      1503475,
+      1488920
     ]
   },
-  "last_update": "2026-12-16 05:38:53"
+  "last_update": "2026-12-16 16:58:03"
 }
