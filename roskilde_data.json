@@ -5,22 +5,22 @@
     "DKK": "4.87",
     "DKK_trend": "→",
     "NOK": "3.35",
-    "NOK_trend": "→",
+    "NOK_trend": "↓",
     "USD": "33.99",
-    "USD_trend": "→",
+    "USD_trend": "↓",
     "AUD": "21.75",
-    "AUD_trend": "→",
+    "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,536,047",
+    "BTC": "1,568,196",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "34",
-    "wind_speed": "1",
-    "wind_dir": "E",
-    "aqi_value": "81",
+    "temp": "27",
+    "feels_like": "32",
+    "wind_speed": "3",
+    "wind_dir": "ESE",
+    "aqi_value": "70",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Two Chinese Men Arrested in Pattaya, One on a Four Year Overstay and One With Illegal Entry",
-    "Pattaya Mayor Chairs Meeting on Enhancing International Fireworks Festival with Possible Drone Shows Over the Bay",
-    "Sri Racha Municipality and TAT Prepare for Healing Race Festival in Chonburi",
-    "British tourist injured in Pattaya Beach clash with foreign couple",
-    "Pattaya Officials Inspect Lion World Café in Soi Thepprasit Where Tourists Can Closely Interact with Lion Cubs",
-    "Russian man to be deported after throwing bottle at woman in Pattaya"
+    "Record fleet as 6th ILCA Asian & Open Championships kick off in Pattaya",
+    "Pattaya Land expands hospitality portfolio with two hotels in Thailand - Travel Daily News Asia-Pacific",
+    "Nearly Two-Metre Python Found Climbing Rental Room Roof in Pattaya, Rescued and Released into the Wild",
+    "Chonburi Tourism Federation Meeting Hears 2027 Outlook: China, India, and Russia Still Lead Pattaya Markets as Vietnam Competes on Price",
+    "Pattaya Holds Community Forum to Gather Input for Local Development Plan 2028–2032",
+    "Pattaya Skyline - 6th ILCA Asian & Open Championships in Pattaya - Day 1 - Sail-World.com"
   ],
   "flights": [
     {
@@ -153,7 +153,8 @@
       36.745,
       36.628,
       36.46,
-      36.383
+      36.383,
+      36.455
     ],
     "USD": [
       33.3551,
@@ -219,7 +220,8 @@
       33.9603,
       34.0599,
       33.97,
-      33.9901
+      33.9901,
+      34.0351
     ],
     "DKK": [
       5.1134,
@@ -285,7 +287,8 @@
       4.9157,
       4.8998,
       4.8771,
-      4.8668
+      4.8668,
+      4.8764
     ],
     "NOK": [
       3.5362,
@@ -351,7 +354,8 @@
       3.4258,
       3.4011,
       3.3619,
-      3.3574
+      3.3574,
+      3.388
     ],
     "AUD": [
       23.7496,
@@ -417,7 +421,8 @@
       22.1877,
       22.0877,
       21.8834,
-      21.7563
+      21.7563,
+      21.9199
     ],
     "RUB": [
       0.4105,
@@ -470,8 +475,8 @@
       1556893,
       1503475,
       1495043,
-      1536047
+      1568196
     ]
   },
-  "last_update": "2026-12-17 21:37:47"
+  "last_update": "2026-12-18 02:20:57"
 }
