@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,536,027",
+    "BTC": "1,536,047",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "32",
-    "feels_like": "37",
-    "wind_speed": "6",
-    "wind_dir": "WNW",
-    "aqi_value": "64",
+    "temp": "28",
+    "feels_like": "34",
+    "wind_speed": "1",
+    "wind_dir": "E",
+    "aqi_value": "81",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "1.6"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Russian Streamer Seen Throwing Bottle at Woman in Pattaya Livestream Detained, Blacklisted and to be Deported",
-    "Russian man to be deported after throwing bottle at woman in Pattaya",
-    "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
-    "Pattaya raid nets two Chinese men, four mystery passports",
-    "Moment Aussie is stabbed in Thailand over love triangle",
-    "French pensioner, 86, found after 20 minutes underwater at Pattaya village"
+    "Two Chinese Men Arrested in Pattaya, One on a Four Year Overstay and One With Illegal Entry",
+    "Pattaya Mayor Chairs Meeting on Enhancing International Fireworks Festival with Possible Drone Shows Over the Bay",
+    "Sri Racha Municipality and TAT Prepare for Healing Race Festival in Chonburi",
+    "British tourist injured in Pattaya Beach clash with foreign couple",
+    "Pattaya Officials Inspect Lion World Café in Soi Thepprasit Where Tourists Can Closely Interact with Lion Cubs",
+    "Russian man to be deported after throwing bottle at woman in Pattaya"
   ],
   "flights": [
     {
@@ -470,8 +470,8 @@
       1556893,
       1503475,
       1495043,
-      1536027
+      1536047
     ]
   },
-  "last_update": "2026-12-17 14:35:08"
+  "last_update": "2026-12-17 21:37:47"
 }
