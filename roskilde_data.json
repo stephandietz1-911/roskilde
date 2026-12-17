@@ -12,15 +12,15 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,568,196",
+    "BTC": "1,553,949",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "32",
-    "wind_speed": "3",
-    "wind_dir": "ESE",
-    "aqi_value": "70",
+    "temp": "26",
+    "feels_like": "31",
+    "wind_speed": "4",
+    "wind_dir": "SE",
+    "aqi_value": "71",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Record fleet as 6th ILCA Asian & Open Championships kick off in Pattaya",
+    "Record fleet at ILCA Asian & Open Championships",
+    "South Pattaya fire station to stay put, mayor confirms amid safety concerns",
+    "Russian blacklisted after throwing bottle at woman’s face during Pattaya livestream",
+    "It's Up to My Feelings: The Pattaya Freelancer I Met at a 7-Eleven | Free The Animal",
     "Pattaya Land expands hospitality portfolio with two hotels in Thailand - Travel Daily News Asia-Pacific",
-    "Nearly Two-Metre Python Found Climbing Rental Room Roof in Pattaya, Rescued and Released into the Wild",
-    "Chonburi Tourism Federation Meeting Hears 2027 Outlook: China, India, and Russia Still Lead Pattaya Markets as Vietnam Competes on Price",
-    "Pattaya Holds Community Forum to Gather Input for Local Development Plan 2028–2032",
-    "Pattaya Skyline - 6th ILCA Asian & Open Championships in Pattaya - Day 1 - Sail-World.com"
+    "Nearly Two-Metre Python Found Climbing Rental Room Roof in Pattaya, Rescued and Released into the Wild"
   ],
   "flights": [
     {
@@ -475,8 +475,8 @@
       1556893,
       1503475,
       1495043,
-      1568196
+      1553949
     ]
   },
-  "last_update": "2026-12-18 02:20:57"
+  "last_update": "2026-12-18 05:57:12"
 }
