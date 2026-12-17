@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,512,580",
+    "BTC": "1,536,027",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "35",
-    "wind_speed": "5",
-    "wind_dir": "NE",
-    "aqi_value": "67",
+    "temp": "32",
+    "feels_like": "37",
+    "wind_speed": "6",
+    "wind_dir": "WNW",
+    "aqi_value": "64",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "1.9"
+    "uv_index": "1.6"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "‘Lost my temper’: Melbourne man stabbed in Thai love triangle brawl",
+    "Russian Streamer Seen Throwing Bottle at Woman in Pattaya Livestream Detained, Blacklisted and to be Deported",
+    "Russian man to be deported after throwing bottle at woman in Pattaya",
+    "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
+    "Pattaya raid nets two Chinese men, four mystery passports",
     "Moment Aussie is stabbed in Thailand over love triangle",
-    "French pensioner, 86, found after 20 minutes underwater at Pattaya village",
-    "Turkish woman rescued from seventh-floor Pattaya condo balcony over 8,000-baht dispute",
-    "Australian man stabbed after online challenge from Thai girlfriend’s ex",
-    "Baht bus driver runs after foreign motorist following Pattaya collision"
+    "French pensioner, 86, found after 20 minutes underwater at Pattaya village"
   ],
   "flights": [
     {
@@ -470,8 +470,8 @@
       1556893,
       1503475,
       1495043,
-      1512580
+      1536027
     ]
   },
-  "last_update": "2026-12-17 08:17:05"
+  "last_update": "2026-12-17 14:35:08"
 }
