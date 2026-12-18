@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,539,191",
-    "BTC_trend": "↑"
+    "BTC": "1,523,501",
+    "BTC_trend": "↓"
   },
   "weather": {
     "temp": "30",
     "feels_like": "35",
-    "wind_speed": "5",
-    "wind_dir": "SSE",
+    "wind_speed": "10",
+    "wind_dir": "WSW",
     "aqi_value": "70",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "2.4"
+    "uv_index": "1.8"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Celebrate the Magic of Christmas with Royal Cliff, Pattaya",
+    "Men caught urinating and defecating on Pattaya Beach",
+    "Homeless man punches Pakistani tourist for not giving money in Pattaya",
+    "THAI AIRWAYS INTERNATIONAL – WGP#1 WATERJET WORLD CUP 2026-2027",
     "Record 142-boat fleet starts ILCA Asian & Open Championships in Pattaya",
-    "South Pattaya fire station to stay put, mayor confirms amid safety concerns",
-    "Russian blacklisted after throwing bottle at woman’s face during Pattaya livestream",
-    "It's Up to My Feelings: The Pattaya Freelancer I Met at a 7-Eleven | Free The Animal",
-    "Pattaya Land expands hospitality portfolio with two hotels in Thailand - Travel Daily News Asia-Pacific",
-    "Nearly Two-Metre Python Found Climbing Rental Room Roof in Pattaya, Rescued and Released into the Wild"
+    "South Pattaya fire station to stay put, mayor confirms amid safety concerns"
   ],
   "flights": [
     {
@@ -475,8 +475,8 @@
       1503475,
       1495043,
       1524874,
-      1539191
+      1523501
     ]
   },
-  "last_update": "2026-12-18 08:59:05"
+  "last_update": "2026-12-18 14:59:48"
 }
