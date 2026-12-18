@@ -1,36 +1,36 @@
 {
   "currencies": {
-    "EUR": "36.37",
-    "EUR_trend": "↓",
-    "DKK": "4.87",
-    "DKK_trend": "→",
-    "NOK": "3.35",
-    "NOK_trend": "↓",
-    "USD": "33.99",
-    "USD_trend": "↓",
-    "AUD": "21.75",
-    "AUD_trend": "↓",
+    "EUR": "36.48",
+    "EUR_trend": "↑",
+    "DKK": "4.88",
+    "DKK_trend": "↑",
+    "NOK": "3.39",
+    "NOK_trend": "→",
+    "USD": "34.06",
+    "USD_trend": "↑",
+    "AUD": "21.92",
+    "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,553,949",
+    "BTC": "1,539,191",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "31",
-    "wind_speed": "4",
-    "wind_dir": "SE",
-    "aqi_value": "71",
+    "temp": "30",
+    "feels_like": "35",
+    "wind_speed": "5",
+    "wind_dir": "SSE",
+    "aqi_value": "70",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "2.4"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Record fleet at ILCA Asian & Open Championships",
+    "Record 142-boat fleet starts ILCA Asian & Open Championships in Pattaya",
     "South Pattaya fire station to stay put, mayor confirms amid safety concerns",
     "Russian blacklisted after throwing bottle at woman’s face during Pattaya livestream",
     "It's Up to My Feelings: The Pattaya Freelancer I Met at a 7-Eleven | Free The Animal",
@@ -445,7 +445,6 @@
       0.4085
     ],
     "BTC": [
-      2194300,
       2140092,
       2104428,
       1989304,
@@ -475,8 +474,9 @@
       1556893,
       1503475,
       1495043,
-      1553949
+      1524874,
+      1539191
     ]
   },
-  "last_update": "2026-12-18 05:57:12"
+  "last_update": "2026-12-18 08:59:05"
 }
