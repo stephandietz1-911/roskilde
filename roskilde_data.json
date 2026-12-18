@@ -12,15 +12,15 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,556,880",
+    "BTC": "1,556,408",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "32",
-    "wind_speed": "8",
-    "wind_dir": "SE",
-    "aqi_value": "68",
+    "temp": "25",
+    "feels_like": "30",
+    "wind_speed": "6",
+    "wind_dir": "SW",
+    "aqi_value": "65",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "Central Group Opens 430 Million Baht Tops Wongamat Lifestyle Mall in North Pattaya",
     "Chonburi Deputy Governor Leads Safety Inspection of Walking Street Venues Ahead of New Year 2027",
     "Tourism Authority of Thailand Statement Regarding Financial Support for Tomorrowland Thailand 2026",
     "ILCA 4 Women - 6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
     "6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
-    "Immigration Police Arrest 56-Year-Old Turkish Fugitive Wanted for Intentional Murder at Jomtien Accommodation",
-    "Pattaya Police Investigate Motorcycle Taxi Fare of 250 Baht Plus 20 Baht Tip After Chinese Influencer’s Clip Sparks Criticism"
+    "Immigration Police Arrest 56-Year-Old Turkish Fugitive Wanted for Intentional Murder at Jomtien Accommodation"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1503475,
       1495043,
       1524874,
-      1556880
+      1556408
     ]
   },
-  "last_update": "2026-12-19 02:29:09"
+  "last_update": "2026-12-19 06:00:14"
 }
