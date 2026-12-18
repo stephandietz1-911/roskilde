@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,523,501",
-    "BTC_trend": "↓"
+    "BTC": "1,534,760",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "35",
-    "wind_speed": "10",
-    "wind_dir": "WSW",
-    "aqi_value": "70",
+    "temp": "27",
+    "feels_like": "34",
+    "wind_speed": "1",
+    "wind_dir": "SE",
+    "aqi_value": "68",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "1.8"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
+    "Immigration Police Arrest 56-Year-Old Turkish Fugitive Wanted for Intentional Murder at Jomtien Accommodation",
+    "Pattaya Police Investigate Motorcycle Taxi Fare of 250 Baht Plus 20 Baht Tip After Chinese Influencer’s Clip Sparks Criticism",
+    "Rotary Club Global Pattaya brings clean drinking water to Nong Prue children",
     "Celebrate the Magic of Christmas with Royal Cliff, Pattaya",
-    "Men caught urinating and defecating on Pattaya Beach",
-    "Homeless man punches Pakistani tourist for not giving money in Pattaya",
-    "THAI AIRWAYS INTERNATIONAL – WGP#1 WATERJET WORLD CUP 2026-2027",
-    "Record 142-boat fleet starts ILCA Asian & Open Championships in Pattaya",
-    "South Pattaya fire station to stay put, mayor confirms amid safety concerns"
+    "Men caught urinating and defecating on Pattaya Beach"
   ],
   "flights": [
     {
@@ -475,8 +475,8 @@
       1503475,
       1495043,
       1524874,
-      1523501
+      1534760
     ]
   },
-  "last_update": "2026-12-18 14:59:48"
+  "last_update": "2026-12-18 21:52:36"
 }
