@@ -1,24 +1,24 @@
 {
   "currencies": {
     "EUR": "36.48",
-    "EUR_trend": "↑",
+    "EUR_trend": "↓",
     "DKK": "4.88",
-    "DKK_trend": "↑",
+    "DKK_trend": "↓",
     "NOK": "3.39",
-    "NOK_trend": "→",
+    "NOK_trend": "↓",
     "USD": "34.06",
-    "USD_trend": "↑",
+    "USD_trend": "↓",
     "AUD": "21.92",
-    "AUD_trend": "→",
+    "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,534,760",
+    "BTC": "1,556,880",
     "BTC_trend": "↑"
   },
   "weather": {
     "temp": "27",
-    "feels_like": "34",
-    "wind_speed": "1",
+    "feels_like": "32",
+    "wind_speed": "8",
     "wind_dir": "SE",
     "aqi_value": "68",
     "aqi_status": "Moderate",
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "Chonburi Deputy Governor Leads Safety Inspection of Walking Street Venues Ahead of New Year 2027",
+    "Tourism Authority of Thailand Statement Regarding Financial Support for Tomorrowland Thailand 2026",
+    "ILCA 4 Women - 6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
     "6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
     "Immigration Police Arrest 56-Year-Old Turkish Fugitive Wanted for Intentional Murder at Jomtien Accommodation",
-    "Pattaya Police Investigate Motorcycle Taxi Fare of 250 Baht Plus 20 Baht Tip After Chinese Influencer’s Clip Sparks Criticism",
-    "Rotary Club Global Pattaya brings clean drinking water to Nong Prue children",
-    "Celebrate the Magic of Christmas with Royal Cliff, Pattaya",
-    "Men caught urinating and defecating on Pattaya Beach"
+    "Pattaya Police Investigate Motorcycle Taxi Fare of 250 Baht Plus 20 Baht Tip After Chinese Influencer’s Clip Sparks Criticism"
   ],
   "flights": [
     {
@@ -154,7 +154,8 @@
       36.628,
       36.46,
       36.383,
-      36.455
+      36.455,
+      36.608
     ],
     "USD": [
       33.3551,
@@ -221,7 +222,8 @@
       34.0599,
       33.97,
       33.9901,
-      34.0351
+      34.0351,
+      34.2003
     ],
     "DKK": [
       5.1134,
@@ -288,7 +290,8 @@
       4.8998,
       4.8771,
       4.8668,
-      4.8764
+      4.8764,
+      4.897
     ],
     "NOK": [
       3.5362,
@@ -355,7 +358,8 @@
       3.4011,
       3.3619,
       3.3574,
-      3.388
+      3.388,
+      3.4213
     ],
     "AUD": [
       23.7496,
@@ -422,7 +426,8 @@
       22.0877,
       21.8834,
       21.7563,
-      21.9199
+      21.9199,
+      22.1223
     ],
     "RUB": [
       0.4105,
@@ -475,8 +480,8 @@
       1503475,
       1495043,
       1524874,
-      1534760
+      1556880
     ]
   },
-  "last_update": "2026-12-18 21:52:36"
+  "last_update": "2026-12-19 02:29:09"
 }
