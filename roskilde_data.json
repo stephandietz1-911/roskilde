@@ -1,29 +1,29 @@
 {
   "currencies": {
-    "EUR": "36.48",
+    "EUR": "36.57",
     "EUR_trend": "↓",
-    "DKK": "4.88",
-    "DKK_trend": "↓",
-    "NOK": "3.39",
-    "NOK_trend": "↓",
-    "USD": "34.06",
-    "USD_trend": "↓",
-    "AUD": "21.92",
-    "AUD_trend": "↓",
+    "DKK": "4.89",
+    "DKK_trend": "→",
+    "NOK": "3.42",
+    "NOK_trend": "↑",
+    "USD": "34.22",
+    "USD_trend": "↑",
+    "AUD": "22.13",
+    "AUD_trend": "→",
     "RUB": "0.41",
-    "RUB_trend": "↓",
-    "BTC": "1,556,408",
+    "RUB_trend": "↑",
+    "BTC": "1,613,675",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "30",
-    "wind_speed": "6",
-    "wind_dir": "SW",
-    "aqi_value": "65",
+    "temp": "26",
+    "feels_like": "32",
+    "wind_speed": "2",
+    "wind_dir": "SE",
+    "aqi_value": "63",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "2.5"
   },
   "alert": {
     "active": false,
@@ -32,10 +32,10 @@
   "news": [
     "Central Group Opens 430 Million Baht Tops Wongamat Lifestyle Mall in North Pattaya",
     "Chonburi Deputy Governor Leads Safety Inspection of Walking Street Venues Ahead of New Year 2027",
+    "TPE Tsai-Chien Wu - 6th ILCA Asian & Open Championships in Pattaya - Day 2",
     "Tourism Authority of Thailand Statement Regarding Financial Support for Tomorrowland Thailand 2026",
     "ILCA 4 Women - 6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
-    "6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
-    "Immigration Police Arrest 56-Year-Old Turkish Fugitive Wanted for Intentional Murder at Jomtien Accommodation"
+    "6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com"
   ],
   "flights": [
     {
@@ -447,10 +447,10 @@
       0.4108,
       0.4102,
       0.4097,
-      0.4085
+      0.4085,
+      0.4109
     ],
     "BTC": [
-      2140092,
       2104428,
       1989304,
       2033386,
@@ -480,8 +480,9 @@
       1503475,
       1495043,
       1524874,
-      1556408
+      1569537,
+      1613675
     ]
   },
-  "last_update": "2026-12-19 06:00:14"
+  "last_update": "2026-12-19 08:58:43"
 }
