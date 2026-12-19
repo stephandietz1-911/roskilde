@@ -12,15 +12,15 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,606,708",
+    "BTC": "1,614,177",
     "BTC_trend": "↑"
   },
   "weather": {
     "temp": "26",
     "feels_like": "32",
-    "wind_speed": "4",
-    "wind_dir": "ESE",
-    "aqi_value": "71",
+    "wind_speed": "2",
+    "wind_dir": "ENE",
+    "aqi_value": "58",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -481,8 +481,8 @@
       1495043,
       1524874,
       1569537,
-      1606708
+      1614177
     ]
   },
-  "last_update": "2026-12-20 00:55:23"
+  "last_update": "2026-12-20 03:53:52"
 }
