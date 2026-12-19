@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,619,351",
+    "BTC": "1,618,894",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "35",
-    "wind_speed": "10",
-    "wind_dir": "WNW",
-    "aqi_value": "59",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "2.5"
+    "temp": "28",
+    "feels_like": "34",
+    "wind_speed": "3",
+    "wind_dir": "ESE",
+    "aqi_value": "115",
+    "aqi_status": "Unhealthy",
+    "aqi_color": "#ef4444",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Pattaya Explores Cloud and AI Technology to Support Smart City Development",
-    "Pattaya Backs Bid to Host Regional Academic Skills Competition in 2029, Reviews Songkran Festival Plans",
+    "Pickup Driver Coming Home After Company Party Crashes Into and Knocks Down 8 Utility Poles Near Pattaya, Causing Widespread Power Outage; Claims He Swerved for a Dog",
+    "Pattaya Provides 21,500 Baht in Emergency Assistance to Fire-Affected Rental Household",
+    "Pattaya Marathon Organizers Report on Event Success as City Reviews Future Improvements",
+    "Pattaya City Council Reviews Fire Service Response Targets, Underground Power Lines, and Major City Development Issues",
     "Pattaya police seek motorbike taxi rider over 250-baht fare for Chinese influencer",
-    "PATTAYA DECEMBER 2026: A JEWEL IN THE CROWN OF HIGH-END BUFFETS",
-    "ILCA 4 Women - 6th ILCA Asian & Open Championships in Pattaya - Day 2",
-    "US aircraft carrier cancels Thailand port visit amid extended Middle East deployment"
+    "TAT says Pattaya Tomorrowland organiser is owed 40m baht, not 158m"
   ],
   "flights": [
     {
@@ -481,8 +481,8 @@
       1495043,
       1524874,
       1569537,
-      1619351
+      1618894
     ]
   },
-  "last_update": "2026-12-19 14:42:29"
+  "last_update": "2026-12-19 20:36:57"
 }
