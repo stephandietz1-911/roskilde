@@ -12,17 +12,17 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,618,894",
+    "BTC": "1,606,708",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "34",
-    "wind_speed": "3",
+    "temp": "26",
+    "feels_like": "32",
+    "wind_speed": "4",
     "wind_dir": "ESE",
-    "aqi_value": "115",
-    "aqi_status": "Unhealthy",
-    "aqi_color": "#ef4444",
+    "aqi_value": "71",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
     "uv_index": "0.0"
   },
   "alert": {
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "Adison Ein THA - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
+    "Ashlea Tan - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
+    "Chonburi Tourism Association Expects Chinese Market Recovery in 2027, Targets Up to 6 Million Chinese Visitors",
+    "Match Centre - Mahasarakham CC FC : Pattaya United",
     "Pickup Driver Coming Home After Company Party Crashes Into and Knocks Down 8 Utility Poles Near Pattaya, Causing Widespread Power Outage; Claims He Swerved for a Dog",
-    "Pattaya Provides 21,500 Baht in Emergency Assistance to Fire-Affected Rental Household",
-    "Pattaya Marathon Organizers Report on Event Success as City Reviews Future Improvements",
-    "Pattaya City Council Reviews Fire Service Response Targets, Underground Power Lines, and Major City Development Issues",
-    "Pattaya police seek motorbike taxi rider over 250-baht fare for Chinese influencer",
-    "TAT says Pattaya Tomorrowland organiser is owed 40m baht, not 158m"
+    "6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com"
   ],
   "flights": [
     {
@@ -481,8 +481,8 @@
       1495043,
       1524874,
       1569537,
-      1618894
+      1606708
     ]
   },
-  "last_update": "2026-12-19 20:36:57"
+  "last_update": "2026-12-20 00:55:23"
 }
