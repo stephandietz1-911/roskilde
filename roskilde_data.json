@@ -12,15 +12,15 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,613,675",
+    "BTC": "1,619,351",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "32",
-    "wind_speed": "2",
-    "wind_dir": "SE",
-    "aqi_value": "63",
+    "temp": "30",
+    "feels_like": "35",
+    "wind_speed": "10",
+    "wind_dir": "WNW",
+    "aqi_value": "59",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "2.5"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Central Group Opens 430 Million Baht Tops Wongamat Lifestyle Mall in North Pattaya",
-    "Chonburi Deputy Governor Leads Safety Inspection of Walking Street Venues Ahead of New Year 2027",
-    "TPE Tsai-Chien Wu - 6th ILCA Asian & Open Championships in Pattaya - Day 2",
-    "Tourism Authority of Thailand Statement Regarding Financial Support for Tomorrowland Thailand 2026",
-    "ILCA 4 Women - 6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com",
-    "6th ILCA Asian & Open Championships in Pattaya - Day 2 - Sail-World.com"
+    "Pattaya Explores Cloud and AI Technology to Support Smart City Development",
+    "Pattaya Backs Bid to Host Regional Academic Skills Competition in 2029, Reviews Songkran Festival Plans",
+    "Pattaya police seek motorbike taxi rider over 250-baht fare for Chinese influencer",
+    "PATTAYA DECEMBER 2026: A JEWEL IN THE CROWN OF HIGH-END BUFFETS",
+    "ILCA 4 Women - 6th ILCA Asian & Open Championships in Pattaya - Day 2",
+    "US aircraft carrier cancels Thailand port visit amid extended Middle East deployment"
   ],
   "flights": [
     {
@@ -481,8 +481,8 @@
       1495043,
       1524874,
       1569537,
-      1613675
+      1619351
     ]
   },
-  "last_update": "2026-12-19 08:58:43"
+  "last_update": "2026-12-19 14:42:29"
 }
