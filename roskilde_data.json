@@ -12,15 +12,15 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,614,177",
+    "BTC": "1,616,306",
     "BTC_trend": "↑"
   },
   "weather": {
     "temp": "26",
-    "feels_like": "32",
-    "wind_speed": "2",
+    "feels_like": "31",
+    "wind_speed": "5",
     "wind_dir": "ENE",
-    "aqi_value": "58",
+    "aqi_value": "64",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -30,9 +30,9 @@
     "message": ""
   },
   "news": [
-    "Adison Ein THA - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
-    "Ashlea Tan - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
+    "Nancy Highfield HKG - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
     "Chonburi Tourism Association Expects Chinese Market Recovery in 2027, Targets Up to 6 Million Chinese Visitors",
+    "Aussie man to face Thai judge over teen’s alleged murder",
     "Match Centre - Mahasarakham CC FC : Pattaya United",
     "Pickup Driver Coming Home After Company Party Crashes Into and Knocks Down 8 Utility Poles Near Pattaya, Causing Widespread Power Outage; Claims He Swerved for a Dog",
     "6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com"
@@ -481,8 +481,8 @@
       1495043,
       1524874,
       1569537,
-      1614177
+      1616306
     ]
   },
-  "last_update": "2026-12-20 03:53:52"
+  "last_update": "2026-12-20 06:43:28"
 }
