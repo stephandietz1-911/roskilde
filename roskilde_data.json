@@ -12,15 +12,15 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,601,884",
+    "BTC": "1,586,396",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "26",
-    "wind_speed": "21",
+    "temp": "24",
+    "feels_like": "22",
+    "wind_speed": "25",
     "wind_dir": "ENE",
-    "aqi_value": "57",
+    "aqi_value": "59",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "South Korean Man in Erratic State, 33, Goes on Rampage Destroying Property and Windows at Pattaya Resort, Detained by Police, Taken to Local Hospital",
+    "Zhi Tong Wai SGP - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com",
+    "Thailand's Thorfun Boonnak - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com",
     "Royal Varuna Yacht Club Hosts International Sporting Competition in Pattaya",
     "Pattaya Joins Bangladesh Victory Day Celebration Marking 55 Years of Independence",
-    "Chonburi PAO President and Deputy Governor Host Birthday Lunch for 402 Residents at Karunyawet Home",
-    "Italian Tourist Questions 55,660 Baht Bill on Walking Street; Tourist Police Check CCTV and Confirm It Matches Three Bottles of Expensive Champagne and 1 kg Lamb Steak",
-    "Foreign youth arrested over theft from French tourists in Pattaya",
-    "British tourist seeks Pattaya police help after UK bank accounts frozen"
+    "Chonburi PAO President and Deputy Governor Host Birthday Lunch for 402 Residents at Karunyawet Home"
   ],
   "flights": [
     {
@@ -476,8 +476,8 @@
       1524874,
       1569537,
       1608673,
-      1601884
+      1586396
     ]
   },
-  "last_update": "2026-12-21 02:02:37"
+  "last_update": "2026-12-21 05:22:45"
 }
