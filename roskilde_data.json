@@ -12,30 +12,28 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,593,650",
+    "BTC": "1,579,033",
     "BTC_trend": "↓"
   },
   "weather": {
     "temp": "28",
-    "feels_like": "33",
-    "wind_speed": "8",
-    "wind_dir": "S",
-    "aqi_value": "66",
+    "feels_like": "31",
+    "wind_speed": "14",
+    "wind_dir": "ENE",
+    "aqi_value": "64",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "1.3"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Foreign youth arrested over theft from French tourists in Pattaya",
-    "Pattaya police arrest two Thai men over $2,000 theft from Russian tourist",
-    "Pattaya Walking Street faces urgent fire safety checks ahead of Christmas and New Year",
-    "Australian tourist gets Pattaya police help after losing all belongings",
-    "Start 2027 with Pattaya Mail January promotion for just 5,000 baht NET",
-    "Nancy Highfield HKG - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com"
+    "Italian Tourist Questions 55,660 Baht Bill on Walking Street; Tourist Police Check CCTV and Confirm It Matches Three Bottles of Expensive Champagne and 1 kg Lamb Steak",
+    "Three Russian Tourists Injured After Six-Wheel Gas Cylinder Truck Hits Passenger Van Near Pattaya",
+    "Nong Nooch World Pattaya Hosts Ukrainian and Philippine Diplomats for Tree-Planting Initiative",
+    "Norwegian Driver in White BMW Claims Car Malfunctioned, Crashes Into Multiple Vehicles on Thapphraya Road in Pattaya Including a Full Baht Bus, Injuring Eight People Including Russian and Canadian Tourists"
   ],
   "flights": [
     {
@@ -476,8 +474,8 @@
       1524874,
       1569537,
       1608673,
-      1593650
+      1579033
     ]
   },
-  "last_update": "2026-12-20 15:35:08"
+  "last_update": "2026-12-20 21:52:06"
 }
