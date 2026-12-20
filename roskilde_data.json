@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,597,368",
+    "BTC": "1,593,650",
     "BTC_trend": "↓"
   },
   "weather": {
     "temp": "28",
-    "feels_like": "30",
-    "wind_speed": "16",
-    "wind_dir": "NE",
+    "feels_like": "33",
+    "wind_speed": "8",
+    "wind_dir": "S",
     "aqi_value": "66",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "3.6"
+    "uv_index": "1.3"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Nancy Highfield HKG - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
-    "Adison Ein THA - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com",
-    "Chonburi Tourism Association Expects Chinese Market Recovery in 2027, Targets Up to 6 Million Chinese Visitors",
-    "Match Centre - Mahasarakham CC FC : Pattaya United",
-    "Pickup Driver Coming Home After Company Party Crashes Into and Knocks Down 8 Utility Poles Near Pattaya, Causing Widespread Power Outage; Claims He Swerved for a Dog",
-    "6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com"
+    "Foreign youth arrested over theft from French tourists in Pattaya",
+    "Pattaya police arrest two Thai men over $2,000 theft from Russian tourist",
+    "Pattaya Walking Street faces urgent fire safety checks ahead of Christmas and New Year",
+    "Australian tourist gets Pattaya police help after losing all belongings",
+    "Start 2027 with Pattaya Mail January promotion for just 5,000 baht NET",
+    "Nancy Highfield HKG - 6th ILCA Asian & Open Championships in Pattaya - Day 3 - Sail-World.com"
   ],
   "flights": [
     {
@@ -476,8 +476,8 @@
       1524874,
       1569537,
       1608673,
-      1597368
+      1593650
     ]
   },
-  "last_update": "2026-12-20 09:25:23"
+  "last_update": "2026-12-20 15:35:08"
 }
