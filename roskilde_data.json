@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.57",
+    "EUR": "36.58",
     "EUR_trend": "↓",
     "DKK": "4.89",
     "DKK_trend": "→",
-    "NOK": "3.42",
-    "NOK_trend": "↑",
-    "USD": "34.21",
+    "NOK": "3.43",
+    "NOK_trend": "→",
+    "USD": "34.24",
     "USD_trend": "↑",
-    "AUD": "22.11",
-    "AUD_trend": "→",
+    "AUD": "22.14",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,586,396",
+    "BTC": "1,573,507",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "24",
-    "feels_like": "22",
-    "wind_speed": "25",
+    "temp": "23",
+    "feels_like": "21",
+    "wind_speed": "26",
     "wind_dir": "ENE",
-    "aqi_value": "59",
+    "aqi_value": "55",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "1.8"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Italian tourist stunned by staggering 55,660-baht bill on Pattaya’s Walking Street",
+    "Drivers risk collisions by cutting across traffic at Pattaya’s Sukhumvit tunnel exit",
+    "Staff Wanted: Legal Assistant",
     "South Korean Man in Erratic State, 33, Goes on Rampage Destroying Property and Windows at Pattaya Resort, Detained by Police, Taken to Local Hospital",
-    "Zhi Tong Wai SGP - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com",
-    "Thailand's Thorfun Boonnak - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com",
-    "Royal Varuna Yacht Club Hosts International Sporting Competition in Pattaya",
-    "Pattaya Joins Bangladesh Victory Day Celebration Marking 55 Years of Independence",
-    "Chonburi PAO President and Deputy Governor Host Birthday Lunch for 402 Residents at Karunyawet Home"
+    "Pattaya skyline - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com",
+    "Thailand's Thorfun Boonnak - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.187,
       37.988,
       37.987,
       38.057,
@@ -157,7 +156,6 @@
       36.608
     ],
     "USD": [
-      33.235,
       33.1397,
       33.2898,
       33.4802,
@@ -224,7 +222,6 @@
       34.2003
     ],
     "DKK": [
-      5.1083,
       5.0816,
       5.0815,
       5.0908,
@@ -291,7 +288,6 @@
       4.897
     ],
     "NOK": [
-      3.5316,
       3.5171,
       3.5176,
       3.5272,
@@ -358,7 +354,6 @@
       3.4213
     ],
     "AUD": [
-      23.7216,
       23.5628,
       23.5272,
       23.5254,
@@ -443,10 +438,10 @@
       0.4102,
       0.4097,
       0.4085,
-      0.4109
+      0.4109,
+      0.4127
     ],
     "BTC": [
-      1989304,
       2033386,
       2068292,
       2080665,
@@ -476,8 +471,9 @@
       1524874,
       1569537,
       1608673,
-      1586396
+      1591828,
+      1573507
     ]
   },
-  "last_update": "2026-12-21 05:22:45"
+  "last_update": "2026-12-21 08:28:07"
 }
