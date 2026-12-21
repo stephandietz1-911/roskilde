@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,573,507",
+    "BTC": "1,577,197",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "23",
-    "feels_like": "21",
-    "wind_speed": "26",
-    "wind_dir": "ENE",
-    "aqi_value": "55",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "1.8"
+    "temp": "29",
+    "feels_like": "30",
+    "wind_speed": "20",
+    "wind_dir": "NE",
+    "aqi_value": "50",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "5.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Italian tourist stunned by staggering 55,660-baht bill on Pattaya’s Walking Street",
-    "Drivers risk collisions by cutting across traffic at Pattaya’s Sukhumvit tunnel exit",
-    "Staff Wanted: Legal Assistant",
-    "South Korean Man in Erratic State, 33, Goes on Rampage Destroying Property and Windows at Pattaya Resort, Detained by Police, Taken to Local Hospital",
-    "Pattaya skyline - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com",
-    "Thailand's Thorfun Boonnak - 6th ILCA Asian & Open Championships in Pattaya - Day 4 - Sail-World.com"
+    "2 Indian men held at Pattaya hotel on US call-centre fraud warrant",
+    "Australian tourist seeks Pattaya police help after argument with girlfriend",
+    "Turkish fugitive wanted for murder arrested in Pattaya on Interpol Red Notice",
+    "8 injured as Norwegian driver’s BMW hits baht bus in Pattaya",
+    "A festive fairytale by the sea",
+    "South Korean Man in Erratic State, 33, Goes on Rampage Destroying Property and Windows at Pattaya Resort, Detained by Police, Taken to Local Hospital"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       1569537,
       1608673,
       1591828,
-      1573507
+      1577197
     ]
   },
-  "last_update": "2026-12-21 08:28:07"
+  "last_update": "2026-12-21 14:45:18"
 }
