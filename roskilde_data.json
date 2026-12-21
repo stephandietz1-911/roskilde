@@ -12,15 +12,15 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,542,991",
+    "BTC": "1,541,902",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "24",
-    "feels_like": "24",
-    "wind_speed": "17",
+    "temp": "22",
+    "feels_like": "22",
+    "wind_speed": "18",
     "wind_dir": "NE",
-    "aqi_value": "45",
+    "aqi_value": "37",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Canadian influencer Spence the Goat resurfaces in Vietnam after street brawls in Pattaya",
-    "Thai Prime Minister Anutin Dismisses Concerns That Krabi Trafficking Discovery of Bangladeshi and Rohingya People Will Affect Thailand’s US Ranking or Tariff Talks",
-    "Tomorrowland Thailand to Add More Thai Design in 2027, Says Organiser Rachata",
-    "Indian tourist missing after scuba dive off Pattaya’s Koh Larn",
-    "2 Indian men held at Pattaya hotel on US call-centre fraud warrant",
-    "Turkish fugitive wanted for murder arrested in Pattaya on Interpol Red Notice"
+    "Pattaya officials seize beach mats and chairs rented out illegally on public beach",
+    "Polish tourist seeks Pattaya police help after luggage damaged on flight from Vietnam",
+    "Pattaya birthday party turns violent after man threatens to shoot friends",
+    "Final-day comebacks crown ILCA Asian & Open champions in Pattaya",
+    "Mixed Champions - 6th ILCA Asian & Open Championships in Pattaya - Day 5 - Sail-World.com",
+    "Top National Thailand Stories From the Past Week: Royal Cremation Ceremony for Her Royal Majesty The Queen Mother, and More"
   ],
   "flights": [
     {
@@ -477,8 +477,8 @@
       1569537,
       1608673,
       1591828,
-      1542991
+      1541902
     ]
   },
-  "last_update": "2026-12-22 00:35:16"
+  "last_update": "2026-12-22 06:48:56"
 }
