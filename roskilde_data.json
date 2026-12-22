@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.58",
-    "EUR_trend": "→",
+    "EUR": "36.57",
+    "EUR_trend": "↓",
     "DKK": "4.89",
     "DKK_trend": "→",
     "NOK": "3.43",
     "NOK_trend": "→",
-    "USD": "34.24",
-    "USD_trend": "↑",
-    "AUD": "22.14",
-    "AUD_trend": "↓",
+    "USD": "34.17",
+    "USD_trend": "↓",
+    "AUD": "22.16",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,541,902",
+    "BTC": "1,534,626",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "22",
-    "feels_like": "22",
-    "wind_speed": "18",
+    "temp": "29",
+    "feels_like": "31",
+    "wind_speed": "16",
     "wind_dir": "NE",
     "aqi_value": "37",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "0.0"
+    "uv_index": "7.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Pattaya officials seize beach mats and chairs rented out illegally on public beach",
-    "Polish tourist seeks Pattaya police help after luggage damaged on flight from Vietnam",
-    "Pattaya birthday party turns violent after man threatens to shoot friends",
-    "Final-day comebacks crown ILCA Asian & Open champions in Pattaya",
-    "Mixed Champions - 6th ILCA Asian & Open Championships in Pattaya - Day 5 - Sail-World.com",
-    "Top National Thailand Stories From the Past Week: Royal Cremation Ceremony for Her Royal Majesty The Queen Mother, and More"
+    "Pattaya Court Set to Deliver Verdicts Today in Two High Profile Linked Murder Cases of Russian Siblings and Thai Family of Three",
+    "Deputy Prime Minister Launches Operation to Tackle Invasive Blackchin Tilapia in Chonburi",
+    "Lions Clubs Pattaya-Sattahip Help Oversee 30th Thai Junior Encyclopedia Competition in Chonburi",
+    "Pattaya Traffic Police Enforce “Arrest-Fine-Change” Against Loud Modified Motorcycle Exhausts in Front of Station",
+    "Tomorrowland Thailand 2026 Draws 150,000 Fans to Pattaya",
+    "Pattaya officials seize beach mats and chairs rented out illegally on public beach"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      37.988,
       37.987,
       38.057,
       38.023,
@@ -157,7 +156,6 @@
       36.586
     ],
     "USD": [
-      33.1397,
       33.2898,
       33.4802,
       33.3447,
@@ -224,7 +222,6 @@
       34.1702
     ],
     "DKK": [
-      5.0816,
       5.0815,
       5.0908,
       5.0863,
@@ -291,7 +288,6 @@
       4.894
     ],
     "NOK": [
-      3.5171,
       3.5176,
       3.5272,
       3.5077,
@@ -358,7 +354,6 @@
       3.4342
     ],
     "AUD": [
-      23.5628,
       23.5272,
       23.5254,
       23.442,
@@ -447,7 +442,6 @@
       0.4127
     ],
     "BTC": [
-      2033386,
       2068292,
       2080665,
       2028666,
@@ -477,8 +471,9 @@
       1569537,
       1608673,
       1591828,
-      1541902
+      1537043,
+      1534626
     ]
   },
-  "last_update": "2026-12-22 06:48:56"
+  "last_update": "2026-12-22 12:37:57"
 }
