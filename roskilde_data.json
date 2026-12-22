@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,534,626",
-    "BTC_trend": "↓"
+    "BTC": "1,544,654",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "29",
-    "feels_like": "31",
-    "wind_speed": "16",
+    "temp": "26",
+    "feels_like": "28",
+    "wind_speed": "11",
     "wind_dir": "NE",
-    "aqi_value": "37",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "7.0"
+    "aqi_value": "82",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Pattaya Court Set to Deliver Verdicts Today in Two High Profile Linked Murder Cases of Russian Siblings and Thai Family of Three",
-    "Deputy Prime Minister Launches Operation to Tackle Invasive Blackchin Tilapia in Chonburi",
-    "Lions Clubs Pattaya-Sattahip Help Oversee 30th Thai Junior Encyclopedia Competition in Chonburi",
-    "Pattaya Traffic Police Enforce “Arrest-Fine-Change” Against Loud Modified Motorcycle Exhausts in Front of Station",
-    "Tomorrowland Thailand 2026 Draws 150,000 Fans to Pattaya",
-    "Pattaya officials seize beach mats and chairs rented out illegally on public beach"
+    "Serious safety concerns raised as try diver goes missing off Pattaya",
+    "Rage Fight Academy Opens Registration for January 2027 Muay Thai Training Programme in Pattaya",
+    "Pattaya Court Sentences Pong and Thong to Death for Murders of Russian Siblings and Thai Family of Three",
+    "Two sentenced to death for Russian siblings, Thai family murders",
+    "Tourist disputes US$1,630 nightlife bill in Thailand – until police check CCTV",
+    "Indonesia Patriots Finish as Runner-Up at Pattaya Winter Cup 2026"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       1608673,
       1591828,
       1537043,
-      1534626
+      1544654
     ]
   },
-  "last_update": "2026-12-22 12:37:57"
+  "last_update": "2026-12-22 19:58:38"
 }
