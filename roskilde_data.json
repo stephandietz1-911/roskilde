@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,602,181",
+    "BTC": "1,605,370",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "34",
-    "wind_speed": "13",
-    "wind_dir": "NE",
-    "aqi_value": "42",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "7.0"
+    "temp": "27",
+    "feels_like": "29",
+    "wind_speed": "10",
+    "wind_dir": "ENE",
+    "aqi_value": "102",
+    "aqi_status": "Unhealthy",
+    "aqi_color": "#ef4444",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Truck crashes into tourist van near Pattaya race circuit, injuring three Russians",
-    "Thai court sentences 2 men to death for murders of Russian siblings and 3 Thais - ABC News",
-    "Pattaya Court Sentences Pong and Thong to Death for Murders of Russian Siblings and Thai Family of Three",
-    "Serious safety concerns raised as try diver goes missing off Pattaya",
-    "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy",
-    "Rage Fight Academy Opens Registration for January 2027 Muay Thai Training Programme in Pattaya"
+    "Pattaya Mayor Attends 104th Anniversary Celebration of Sattahip Naval Base",
+    "Pattaya Officials Meet Thai Company to Discuss Potential Drone Flying Event in the City",
+    "Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan from Chinese woman",
+    "Pattaya Steps Up Public-Space Regulations, Reviews Traffic and Street Vending Issues",
+    "Dutch Man Killed in Motorbike Crash at Notorious Curve on Jomtien Second Road",
+    "No sign of Indian diver, 31, on third day of Pattaya search"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       1591828,
       1537043,
       1635158,
-      1602181
+      1605370
     ]
   },
-  "last_update": "2026-12-23 12:58:56"
+  "last_update": "2026-12-23 20:32:45"
 }
