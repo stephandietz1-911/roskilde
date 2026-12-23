@@ -12,18 +12,18 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,627,899",
+    "BTC": "1,602,181",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "24",
-    "feels_like": "25",
-    "wind_speed": "11",
+    "temp": "31",
+    "feels_like": "34",
+    "wind_speed": "13",
     "wind_dir": "NE",
-    "aqi_value": "35",
+    "aqi_value": "42",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "0.1"
+    "uv_index": "7.0"
   },
   "alert": {
     "active": false,
@@ -34,8 +34,8 @@
     "Thai court sentences 2 men to death for murders of Russian siblings and 3 Thais - ABC News",
     "Pattaya Court Sentences Pong and Thong to Death for Murders of Russian Siblings and Thai Family of Three",
     "Serious safety concerns raised as try diver goes missing off Pattaya",
-    "Rage Fight Academy Opens Registration for January 2027 Muay Thai Training Programme in Pattaya",
-    "Pattaya court sentences two men to death for murders of Russian siblings, Thai family"
+    "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy",
+    "Rage Fight Academy Opens Registration for January 2027 Muay Thai Training Programme in Pattaya"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       1591828,
       1537043,
       1635158,
-      1627899
+      1602181
     ]
   },
-  "last_update": "2026-12-23 07:09:42"
+  "last_update": "2026-12-23 12:58:56"
 }
