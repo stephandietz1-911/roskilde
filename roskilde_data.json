@@ -12,15 +12,15 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,603,120",
+    "BTC": "1,600,023",
     "BTC_trend": "↓"
   },
   "weather": {
     "temp": "24",
-    "feels_like": "26",
-    "wind_speed": "10",
+    "feels_like": "25",
+    "wind_speed": "13",
     "wind_dir": "ENE",
-    "aqi_value": "43",
+    "aqi_value": "40",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "US sailors and Marines send Pattaya sports shoe sales soaring",
+    "JBL Professional, Crown and AMX set the bar at The Standard Pattaya",
     "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
     "Indian woman goes missing after scuba diving in Thailand, no trace after 3 days",
-    "Indian woman goes missing during scuba diving off Thailand's Pattaya, search operation underway",
     "Pattaya Mayor Attends 104th Anniversary Celebration of Sattahip Naval Base",
-    "Pattaya Officials Meet Thai Company to Discuss Potential Drone Flying Event in the City",
-    "Pattaya Steps Up Public-Space Regulations, Reviews Traffic and Street Vending Issues"
+    "Pattaya Officials Meet Thai Company to Discuss Potential Drone Flying Event in the City"
   ],
   "flights": [
     {
@@ -477,8 +477,8 @@
       1591828,
       1537043,
       1635158,
-      1603120
+      1600023
     ]
   },
-  "last_update": "2026-12-24 02:42:34"
+  "last_update": "2026-12-24 06:51:52"
 }
