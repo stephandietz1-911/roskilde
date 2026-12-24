@@ -3,26 +3,26 @@
     "EUR": "36.37",
     "EUR_trend": "↑",
     "DKK": "4.86",
-    "DKK_trend": "→",
+    "DKK_trend": "↑",
     "NOK": "3.42",
-    "NOK_trend": "→",
+    "NOK_trend": "↑",
     "USD": "34.06",
     "USD_trend": "↑",
     "AUD": "22.13",
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,644,256",
+    "BTC": "1,655,308",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "30",
-    "wind_speed": "10",
+    "temp": "25",
+    "feels_like": "28",
+    "wind_speed": "6",
     "wind_dir": "NE",
-    "aqi_value": "97",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
+    "aqi_value": "43",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
     "uv_index": "0.0"
   },
   "alert": {
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Banglamung District and Pattaya Police Inspect Nightlife Venues Ahead of New Year, Focus on No Underage Patrons, Drugs or Weapons; Yes Pattaya Found Clear",
-    "3 days on, Indian tourist who went scuba diving in Thailand remains missing",
-    "Indian woman goes missing during scuba diving excursion off Thailand's Pattaya coast",
-    "Pattaya and Japan lead Thai travellers’ New Year holiday searches",
-    "JBL Professional, Crown and AMX set the bar at The Standard Pattaya",
-    "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago"
+    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls",
+    "Pattaya Officially Opens New Public Restroom Building at Laem Bali Hai Pier; Mayor Inspects, Service Daily 06:00–20:00",
+    "Thailand Proposes January 8 as National Thai Dress Day to Celebrate Royal Heritage and Promote Cultural Identity Worldwide",
+    "Pattaya’s Walking Street Comes Alive on Christmas Eve as Tourists Celebrate",
+    "Indian Tourist Goes Missing While Scuba Diving in Thailand",
+    "Criminal complaint filed as search for diver enters 4th day"
   ],
   "flights": [
     {
@@ -153,7 +153,8 @@
       36.608,
       36.586,
       36.448,
-      36.348
+      36.348,
+      36.267
     ],
     "USD": [
       33.3447,
@@ -219,7 +220,8 @@
       34.2003,
       34.1702,
       34.0954,
-      34.0401
+      34.0401,
+      33.9102
     ],
     "DKK": [
       5.0863,
@@ -285,7 +287,8 @@
       4.897,
       4.894,
       4.8755,
-      4.8622
+      4.8622,
+      4.8519
     ],
     "NOK": [
       3.5077,
@@ -351,7 +354,8 @@
       3.4213,
       3.4342,
       3.4356,
-      3.421
+      3.421,
+      3.4009
     ],
     "AUD": [
       23.442,
@@ -417,7 +421,8 @@
       22.1223,
       22.1505,
       22.1461,
-      22.1135
+      22.1135,
+      22.0979
     ],
     "RUB": [
       0.4105,
@@ -473,8 +478,8 @@
       1537043,
       1635158,
       1600531,
-      1644256
+      1655308
     ]
   },
-  "last_update": "2026-12-24 19:09:31"
+  "last_update": "2026-12-25 01:43:39"
 }
