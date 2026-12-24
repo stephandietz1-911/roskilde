@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,607,623",
+    "BTC": "1,644,256",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "33",
-    "wind_speed": "18",
+    "temp": "28",
+    "feels_like": "30",
+    "wind_speed": "10",
     "wind_dir": "NE",
-    "aqi_value": "38",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "6.8"
+    "aqi_value": "97",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Banglamung District and Pattaya Police Inspect Nightlife Venues Ahead of New Year, Focus on No Underage Patrons, Drugs or Weapons; Yes Pattaya Found Clear",
+    "3 days on, Indian tourist who went scuba diving in Thailand remains missing",
+    "Indian woman goes missing during scuba diving excursion off Thailand's Pattaya coast",
     "Pattaya and Japan lead Thai travellers’ New Year holiday searches",
-    "Indian woman goes missing during scuba dive in Thailand, no trace as search enters third day",
-    "US sailors and Marines send Pattaya sports shoe sales soaring",
     "JBL Professional, Crown and AMX set the bar at The Standard Pattaya",
-    "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
-    "Pattaya Mayor Attends 104th Anniversary Celebration of Sattahip Naval Base"
+    "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago"
   ],
   "flights": [
     {
@@ -473,8 +473,8 @@
       1537043,
       1635158,
       1600531,
-      1607623
+      1644256
     ]
   },
-  "last_update": "2026-12-24 11:56:02"
+  "last_update": "2026-12-24 19:09:31"
 }
