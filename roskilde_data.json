@@ -12,15 +12,15 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,655,308",
+    "BTC": "1,674,041",
     "BTC_trend": "↑"
   },
   "weather": {
     "temp": "25",
-    "feels_like": "28",
-    "wind_speed": "6",
+    "feels_like": "27",
+    "wind_speed": "10",
     "wind_dir": "NE",
-    "aqi_value": "43",
+    "aqi_value": "41",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
     "uv_index": "0.0"
@@ -30,10 +30,10 @@
     "message": ""
   },
   "news": [
-    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls",
-    "Pattaya Officially Opens New Public Restroom Building at Laem Bali Hai Pier; Mayor Inspects, Service Daily 06:00–20:00",
-    "Thailand Proposes January 8 as National Thai Dress Day to Celebrate Royal Heritage and Promote Cultural Identity Worldwide",
-    "Pattaya’s Walking Street Comes Alive on Christmas Eve as Tourists Celebrate",
+    "Pattaya Holds Second “CPR on the Beach” Event, Wants to Build Network of 2,000 Volunteer Lifesavers",
+    "Pattaya Announces National Children’s Day 2027 Plans, Featuring 3,000 Prizes and City Hall Tours",
+    "Pattaya Holds Training Session to Prepare for 2028–2032 Local Development Plan",
+    "Pattaya Launches “Movies Create Careers” Training Course to Support City of Film Ambitions",
     "Indian Tourist Goes Missing While Scuba Diving in Thailand",
     "Criminal complaint filed as search for diver enters 4th day"
   ],
@@ -478,8 +478,8 @@
       1537043,
       1635158,
       1600531,
-      1655308
+      1674041
     ]
   },
-  "last_update": "2026-12-25 01:43:39"
+  "last_update": "2026-12-25 06:16:03"
 }
