@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.46",
+    "EUR": "36.37",
     "EUR_trend": "↑",
-    "DKK": "4.87",
-    "DKK_trend": "↑",
-    "NOK": "3.43",
-    "NOK_trend": "↑",
-    "USD": "34.07",
+    "DKK": "4.86",
+    "DKK_trend": "→",
+    "NOK": "3.42",
+    "NOK_trend": "→",
+    "USD": "34.06",
     "USD_trend": "↑",
-    "AUD": "22.15",
+    "AUD": "22.13",
     "AUD_trend": "↑",
     "RUB": "0.41",
-    "RUB_trend": "↑",
-    "BTC": "1,600,023",
-    "BTC_trend": "↓"
+    "RUB_trend": "→",
+    "BTC": "1,607,623",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "24",
-    "feels_like": "25",
-    "wind_speed": "13",
-    "wind_dir": "ENE",
-    "aqi_value": "40",
+    "temp": "31",
+    "feels_like": "33",
+    "wind_speed": "18",
+    "wind_dir": "NE",
+    "aqi_value": "38",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "0.0"
+    "uv_index": "6.8"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Pattaya and Japan lead Thai travellers’ New Year holiday searches",
+    "Indian woman goes missing during scuba dive in Thailand, no trace as search enters third day",
     "US sailors and Marines send Pattaya sports shoe sales soaring",
     "JBL Professional, Crown and AMX set the bar at The Standard Pattaya",
     "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
-    "Indian woman goes missing after scuba diving in Thailand, no trace after 3 days",
-    "Pattaya Mayor Attends 104th Anniversary Celebration of Sattahip Naval Base",
-    "Pattaya Officials Meet Thai Company to Discuss Potential Drone Flying Event in the City"
+    "Pattaya Mayor Attends 104th Anniversary Celebration of Sattahip Naval Base"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.057,
       38.023,
       38.196,
       38.056,
@@ -157,7 +156,6 @@
       36.348
     ],
     "USD": [
-      33.4802,
       33.3447,
       33.57,
       33.5148,
@@ -224,7 +222,6 @@
       34.0401
     ],
     "DKK": [
-      5.0908,
       5.0863,
       5.1097,
       5.0908,
@@ -291,7 +288,6 @@
       4.8622
     ],
     "NOK": [
-      3.5272,
       3.5077,
       3.5311,
       3.4999,
@@ -358,7 +354,6 @@
       3.421
     ],
     "AUD": [
-      23.5254,
       23.442,
       23.5792,
       23.4754,
@@ -444,10 +439,10 @@
       0.4097,
       0.4085,
       0.4109,
-      0.4127
+      0.4127,
+      0.4119
     ],
     "BTC": [
-      2080665,
       2028666,
       2055951,
       2059169,
@@ -477,8 +472,9 @@
       1591828,
       1537043,
       1635158,
-      1600023
+      1600531,
+      1607623
     ]
   },
-  "last_update": "2026-12-24 06:51:52"
+  "last_update": "2026-12-24 11:56:02"
 }
