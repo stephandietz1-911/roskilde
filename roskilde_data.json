@@ -12,29 +12,29 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,711,288",
+    "BTC": "1,676,821",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "33",
-    "wind_speed": "11",
+    "temp": "27",
+    "feels_like": "30",
+    "wind_speed": "13",
     "wind_dir": "NE",
-    "aqi_value": "78",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "0.1"
+    "aqi_value": "45",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Finnish Tourist Shot Dead Outside Pattaya Housing Estate on Christmas Morning - Chrome Crumpet",
     "Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive | India News",
     "Finnish man shot dead in Pattaya on Christmas morning",
     "Merry Christmas, Happy New Year 2027 and Thank You from Pattaya Mail",
     "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister",
-    "Man claims revenge for sister after Finnish brother-in-law shot dead in Pattaya",
     "Finnish man shot dead in Pattaya by girlfriend’s brother-in-law on Christmas Day"
   ],
   "flights": [
@@ -479,8 +479,8 @@
       1635158,
       1600531,
       1668783,
-      1711288
+      1676821
     ]
   },
-  "last_update": "2026-12-25 17:57:17"
+  "last_update": "2026-12-26 00:30:44"
 }
