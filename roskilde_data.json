@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.37",
+    "EUR": "36.28",
     "EUR_trend": "↑",
-    "DKK": "4.86",
-    "DKK_trend": "↑",
-    "NOK": "3.42",
+    "DKK": "4.85",
+    "DKK_trend": "→",
+    "NOK": "3.41",
     "NOK_trend": "↑",
-    "USD": "34.06",
-    "USD_trend": "↑",
-    "AUD": "22.13",
+    "USD": "33.90",
+    "USD_trend": "↓",
+    "AUD": "22.11",
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,674,041",
+    "BTC": "1,671,137",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "27",
-    "wind_speed": "10",
+    "temp": "30",
+    "feels_like": "32",
+    "wind_speed": "20",
     "wind_dir": "NE",
-    "aqi_value": "41",
+    "aqi_value": "44",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "0.0"
+    "uv_index": "5.3"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Indian Tourist Goes Missing While Scuba Diving in Thailand",
     "Pattaya Holds Second “CPR on the Beach” Event, Wants to Build Network of 2,000 Volunteer Lifesavers",
     "Pattaya Announces National Children’s Day 2027 Plans, Featuring 3,000 Prizes and City Hall Tours",
     "Pattaya Holds Training Session to Prepare for 2028–2032 Local Development Plan",
     "Pattaya Launches “Movies Create Careers” Training Course to Support City of Film Ambitions",
-    "Indian Tourist Goes Missing While Scuba Diving in Thailand",
-    "Criminal complaint filed as search for diver enters 4th day"
+    "Indian woman goes missing during scuba dive off Thailand’s Pattaya, search enters third day"
   ],
   "flights": [
     {
@@ -445,10 +445,10 @@
       0.4085,
       0.4109,
       0.4127,
-      0.4119
+      0.4119,
+      0.4114
     ],
     "BTC": [
-      2028666,
       2055951,
       2059169,
       2021588,
@@ -478,8 +478,9 @@
       1537043,
       1635158,
       1600531,
-      1674041
+      1668783,
+      1671137
     ]
   },
-  "last_update": "2026-12-25 06:16:03"
+  "last_update": "2026-12-25 10:17:06"
 }
