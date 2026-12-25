@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,671,137",
+    "BTC": "1,711,288",
     "BTC_trend": "↑"
   },
   "weather": {
     "temp": "30",
-    "feels_like": "32",
-    "wind_speed": "20",
+    "feels_like": "33",
+    "wind_speed": "11",
     "wind_dir": "NE",
-    "aqi_value": "44",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "5.3"
+    "aqi_value": "78",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "0.1"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Indian Tourist Goes Missing While Scuba Diving in Thailand",
-    "Pattaya Holds Second “CPR on the Beach” Event, Wants to Build Network of 2,000 Volunteer Lifesavers",
-    "Pattaya Announces National Children’s Day 2027 Plans, Featuring 3,000 Prizes and City Hall Tours",
-    "Pattaya Holds Training Session to Prepare for 2028–2032 Local Development Plan",
-    "Pattaya Launches “Movies Create Careers” Training Course to Support City of Film Ambitions",
-    "Indian woman goes missing during scuba dive off Thailand’s Pattaya, search enters third day"
+    "Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive | India News",
+    "Finnish man shot dead in Pattaya on Christmas morning",
+    "Merry Christmas, Happy New Year 2027 and Thank You from Pattaya Mail",
+    "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister",
+    "Man claims revenge for sister after Finnish brother-in-law shot dead in Pattaya",
+    "Finnish man shot dead in Pattaya by girlfriend’s brother-in-law on Christmas Day"
   ],
   "flights": [
     {
@@ -479,8 +479,8 @@
       1635158,
       1600531,
       1668783,
-      1671137
+      1711288
     ]
   },
-  "last_update": "2026-12-25 10:17:06"
+  "last_update": "2026-12-25 17:57:17"
 }
