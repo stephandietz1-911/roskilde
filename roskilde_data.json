@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,692,636",
-    "BTC_trend": "↑"
+    "BTC": "1,662,145",
+    "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "26",
-    "wind_speed": "28",
-    "wind_dir": "ENE",
-    "aqi_value": "48",
+    "temp": "30",
+    "feels_like": "30",
+    "wind_speed": "22",
+    "wind_dir": "NE",
+    "aqi_value": "47",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "3.5"
+    "uv_index": "3.1"
   },
   "alert": {
-    "active": false,
-    "message": ""
+    "active": true,
+    "message": "⚠️ OFFICIAL WARNING: Gulf of Thailand on alert for 2–4m waves through December 29"
   },
   "news": [
+    "Scuba operator suspended in Indian woman's Pattaya disappearance | Tap to know more | Inshorts",
     "Pattaya shooting leaves Finn dead",
+    "Finnish man shot dead in Pattaya on Christmas Day, Thai brother-in-law arrested",
     "Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive | India News",
-    "Finnish man shot dead in Pattaya on Christmas morning",
     "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister",
-    "Indian Tourist Goes Missing While Scuba Diving in Thailand",
-    "Criminal complaint filed as search for diver enters 4th day"
+    "Indian Tourist Goes Missing While Scuba Diving in Thailand"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1600531,
       1668783,
       1687360,
-      1692636
+      1662145
     ]
   },
-  "last_update": "2026-12-26 09:20:44"
+  "last_update": "2026-12-26 15:54:29"
 }
