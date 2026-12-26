@@ -12,15 +12,15 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,672,350",
+    "BTC": "1,666,839",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "32",
-    "feels_like": "37",
-    "wind_speed": "15",
-    "wind_dir": "SW",
-    "aqi_value": "48",
+    "temp": "21",
+    "feels_like": "17",
+    "wind_speed": "30",
+    "wind_dir": "NE",
+    "aqi_value": "43",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
     "uv_index": "0.0"
@@ -31,11 +31,11 @@
   },
   "news": [
     "Pattaya Dolphins United vs Nakhon Pathom United FC on 27 Dec, 12:00 in Thailand Thai League 2 | Football.com Ghana Live Betting",
-    "Scuba operator suspended in Indian woman's Pattaya disappearance | Tap to know more | Inshorts",
     "Pattaya shooting leaves Finn dead",
     "Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive | India News",
     "Finnish man shot dead in Pattaya on Christmas morning",
-    "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister"
+    "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister",
+    "Finnish man shot dead in Pattaya by girlfriend’s brother-in-law on Christmas Day"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1600531,
       1668783,
       1687360,
-      1672350
+      1666839
     ]
   },
-  "last_update": "2026-12-27 02:43:10"
+  "last_update": "2026-12-27 06:03:50"
 }
