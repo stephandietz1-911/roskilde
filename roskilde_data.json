@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,662,145",
+    "BTC": "1,671,573",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "30",
+    "temp": "26",
+    "feels_like": "25",
     "wind_speed": "22",
-    "wind_dir": "NE",
-    "aqi_value": "47",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "3.1"
+    "wind_dir": "ENE",
+    "aqi_value": "65",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "0.0"
   },
   "alert": {
-    "active": true,
-    "message": "⚠️ OFFICIAL WARNING: Gulf of Thailand on alert for 2–4m waves through December 29"
+    "active": false,
+    "message": ""
   },
   "news": [
+    "Pattaya Dolphins United vs Nakhon Pathom United FC on 27 Dec, 12:00 in Thailand Thai League 2 | Football.com Ghana Live Betting",
     "Scuba operator suspended in Indian woman's Pattaya disappearance | Tap to know more | Inshorts",
     "Pattaya shooting leaves Finn dead",
-    "Finnish man shot dead in Pattaya on Christmas Day, Thai brother-in-law arrested",
     "Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive | India News",
-    "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister",
-    "Indian Tourist Goes Missing While Scuba Diving in Thailand"
+    "Finnish man shot dead in Pattaya on Christmas morning",
+    "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1600531,
       1668783,
       1687360,
-      1662145
+      1671573
     ]
   },
-  "last_update": "2026-12-26 15:54:29"
+  "last_update": "2026-12-26 22:31:04"
 }
