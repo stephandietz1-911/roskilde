@@ -12,22 +12,22 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,671,573",
+    "BTC": "1,672,350",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "26",
-    "feels_like": "25",
-    "wind_speed": "22",
-    "wind_dir": "ENE",
-    "aqi_value": "65",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
+    "temp": "32",
+    "feels_like": "37",
+    "wind_speed": "15",
+    "wind_dir": "SW",
+    "aqi_value": "48",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
     "uv_index": "0.0"
   },
   "alert": {
-    "active": false,
-    "message": ""
+    "active": true,
+    "message": "⚠️ OFFICIAL WARNING: Gulf of Thailand on alert for 2–4m waves through December 29"
   },
   "news": [
     "Pattaya Dolphins United vs Nakhon Pathom United FC on 27 Dec, 12:00 in Thailand Thai League 2 | Football.com Ghana Live Betting",
@@ -480,8 +480,8 @@
       1600531,
       1668783,
       1687360,
-      1671573
+      1672350
     ]
   },
-  "last_update": "2026-12-26 22:31:04"
+  "last_update": "2026-12-27 02:43:10"
 }
