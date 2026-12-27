@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,687,018",
+    "BTC": "1,687,406",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "25",
-    "wind_speed": "24",
+    "temp": "23",
+    "feels_like": "21",
+    "wind_speed": "19",
     "wind_dir": "NE",
-    "aqi_value": "51",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "2.3"
+    "aqi_value": "49",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Pattaya host bar raided as 29 people test positive for drugs",
-    "BCCT donates 33,000 baht to support Father Ray Foundation",
-    "Pattaya nightclub morning raid finds 24 drug-positive visitors and 75 ketamine vapes",
-    "Pattaya warns Koh Larn tourists over high tides at piers during New Year rush",
-    "Bangkok traffic policeman arrests suspected drug user after spotting erratic driving",
-    "Pattaya Mayor and Banglamung District Chief Open 18th “Walk and Eat Na Kluea” Festival with Over 180 Local Food Stalls, Running Weekends to January 31st"
+    "Match Centre - Pattaya United : Nakhonpathom United",
+    "Foreigners Scuffle on Pattaya Beach on Christmas Day After Phone Filming Argument; One Put in Headlock Until Limp, Instigator Flees Before Police Arrive",
+    "Tourists Flock to Koh Sichang Ferries from Sri Racha for New Year Holidays; Police Urge Life Jackets and Warn of Motorcycle and Accommodation Scams",
+    "Thailand’s tourism competitiveness faces a new aviation reality in 2027",
+    "Foreigner in Santa Outfit Punched in Face on Christmas Day Night at Mouth of Soi 6 in Pattaya; Motorcycle Taxi Drivers Intervene",
+    "Pattaya host bar raided as 29 people test positive for drugs"
   ],
   "flights": [
     {
@@ -475,8 +475,8 @@
       1668783,
       1687360,
       1668486,
-      1687018
+      1687406
     ]
   },
-  "last_update": "2026-12-27 16:27:25"
+  "last_update": "2026-12-27 23:29:21"
 }
