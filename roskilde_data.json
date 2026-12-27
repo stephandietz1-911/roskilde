@@ -12,13 +12,13 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,687,406",
+    "BTC": "1,686,905",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "23",
-    "feels_like": "21",
-    "wind_speed": "19",
+    "temp": "21",
+    "feels_like": "19",
+    "wind_speed": "20",
     "wind_dir": "NE",
     "aqi_value": "49",
     "aqi_status": "Good",
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "Match Centre - Pattaya United : Nakhonpathom United",
-    "Foreigners Scuffle on Pattaya Beach on Christmas Day After Phone Filming Argument; One Put in Headlock Until Limp, Instigator Flees Before Police Arrive",
-    "Tourists Flock to Koh Sichang Ferries from Sri Racha for New Year Holidays; Police Urge Life Jackets and Warn of Motorcycle and Accommodation Scams",
-    "Thailand’s tourism competitiveness faces a new aviation reality in 2027",
-    "Foreigner in Santa Outfit Punched in Face on Christmas Day Night at Mouth of Soi 6 in Pattaya; Motorcycle Taxi Drivers Intervene",
-    "Pattaya host bar raided as 29 people test positive for drugs"
+    "Japan snowstorm disrupts flights, Thai travellers advised to check airline updates",
+    "Pattaya raises red flags and suspends small boats amid rough seas",
+    "Foreign tourists clash in beach brawl after phone knocked during Pattaya Christmas crowd",
+    "Forget the snow, Pattaya has sunshine, sandy beaches and festive nights",
+    "Thai Prime Minister travels to China for landmark Mekong–Lancang summit",
+    "Russian Man, 34, Dies After While Riding His Motorcycle He Hits Dog That Ran Across Mapprachan Road in Pattaya; Dog Also Dies"
   ],
   "flights": [
     {
@@ -475,8 +475,8 @@
       1668783,
       1687360,
       1668486,
-      1687406
+      1686905
     ]
   },
-  "last_update": "2026-12-27 23:29:21"
+  "last_update": "2026-12-28 03:55:56"
 }
