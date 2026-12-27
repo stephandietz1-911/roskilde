@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,663,399",
-    "BTC_trend": "↓"
+    "BTC": "1,687,018",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "23",
-    "feels_like": "19",
-    "wind_speed": "31",
+    "temp": "27",
+    "feels_like": "25",
+    "wind_speed": "24",
     "wind_dir": "NE",
-    "aqi_value": "39",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "3.6"
+    "aqi_value": "51",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "2.3"
   },
   "alert": {
-    "active": true,
-    "message": "⚠️ OFFICIAL WARNING: Gulf of Thailand on alert for 2–4m waves through December 29"
+    "active": false,
+    "message": ""
   },
   "news": [
-    "Where to celebrate New Year in Chon Buri (2027)",
-    "Pattaya Mayor and Banglamung District Chief Open 18th “Walk and Eat Na Kluea” Festival with Over 180 Local Food Stalls, Running Weekends to January 31st",
-    "Pattaya Hosts 25th Annual Petanque Tournament with More Than 300 Teams Competing",
-    "Pattaya Deputy Mayor Opens New Year Family Event at Chonburi Drug Rehabilitation Center",
-    "Pattaya Dolphins United vs Nakhon Pathom United FC on 27 Dec, 12:00 in Thailand Thai League 2 | Football.com Ghana Live Betting",
-    "Chonburi Mobile Medical Unit Provides Free Healthcare Services to Phan Thong Residents"
+    "Pattaya host bar raided as 29 people test positive for drugs",
+    "BCCT donates 33,000 baht to support Father Ray Foundation",
+    "Pattaya nightclub morning raid finds 24 drug-positive visitors and 75 ketamine vapes",
+    "Pattaya warns Koh Larn tourists over high tides at piers during New Year rush",
+    "Bangkok traffic policeman arrests suspected drug user after spotting erratic driving",
+    "Pattaya Mayor and Banglamung District Chief Open 18th “Walk and Eat Na Kluea” Festival with Over 180 Local Food Stalls, Running Weekends to January 31st"
   ],
   "flights": [
     {
@@ -475,8 +475,8 @@
       1668783,
       1687360,
       1668486,
-      1663399
+      1687018
     ]
   },
-  "last_update": "2026-12-27 09:33:25"
+  "last_update": "2026-12-27 16:27:25"
 }
