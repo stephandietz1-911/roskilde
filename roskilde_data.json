@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "↑",
-    "BTC": "1,667,975",
+    "BTC": "1,625,941",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "20",
-    "feels_like": "18",
-    "wind_speed": "19",
-    "wind_dir": "NE",
-    "aqi_value": "37",
+    "temp": "28",
+    "feels_like": "28",
+    "wind_speed": "18",
+    "wind_dir": "NNE",
+    "aqi_value": "40",
     "aqi_status": "Good",
     "aqi_color": "#10b981",
-    "uv_index": "0.7"
+    "uv_index": "5.8"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Polish Martyna Stachowiak - 6th ILCA Asian & Open Championships in Pattaya - Day 1",
-    "High tides delay Pattaya passenger ferries at Koh Larn pier",
-    "Japan snowstorm disrupts flights, Thai travellers advised to check airline updates",
-    "Pattaya raises red flags and suspends small boats amid rough seas",
-    "Foreign tourists clash in beach brawl after phone knocked during Pattaya Christmas crowd",
-    "Forget the snow, Pattaya has sunshine, sandy beaches and festive nights"
+    "Russian man killed in Pattaya motorcycle crash after hitting dog",
+    "Foreign man in Santa costume punched near Pattaya Soi 6 on Christmas night",
+    "Foreigner flees after brawl at child drummer’s show on Pattaya beach",
+    "Adison Ein THA - 6th ILCA Asian & Open Championships in Pattaya - Day 3",
+    "Pattaya Skyline - 6th ILCA Asian & Open Championships in Pattaya - Day 1",
+    "Japan snowstorm disrupts flights, Thai travellers advised to check airline updates"
   ],
   "flights": [
     {
@@ -471,8 +471,8 @@
       1687360,
       1668486,
       1671472,
-      1667975
+      1625941
     ]
   },
-  "last_update": "2026-12-28 07:38:18"
+  "last_update": "2026-12-28 14:25:43"
 }
