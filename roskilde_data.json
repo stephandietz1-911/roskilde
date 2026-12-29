@@ -12,30 +12,30 @@
     "AUD_trend": "↑",
     "RUB": "0.42",
     "RUB_trend": "→",
-    "BTC": "1,667,801",
-    "BTC_trend": "↑"
+    "BTC": "1,656,772",
+    "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "24",
-    "feels_like": "23",
-    "wind_speed": "13",
-    "wind_dir": "NE",
-    "aqi_value": "42",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
-    "uv_index": "2.6"
+    "temp": "30",
+    "feels_like": "30",
+    "wind_speed": "12",
+    "wind_dir": "NNE",
+    "aqi_value": "70",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "2.8"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Magical Ocean Lights on Pattaya Beach at Night",
-    "Chonburi Volunteers Join Pattaya Beach Cleanup and Improvement Activity Honoring His Royal Majesty King Taksin the Great",
-    "Top National Thailand Stories From the Past Week: 2 Suspects Sentenced to Death for Murders of Russian Siblings and Thai Family, Foreign Influencers Need Work Permits",
-    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls",
-    "Russian man killed in Pattaya motorcycle crash after hitting dog",
-    "Foreign man in Santa costume punched near Pattaya Soi 6 on Christmas night"
+    "Norwegian church hosts New Year’s Eve party in Pattaya",
+    "Where to watch New Year fireworks 2027 in Bangkok, Chiang Mai and Chon Buri",
+    "Maldives shuts door on Israeli tourists while Thailand remains open",
+    "Nordic tourists show growing demand for Thailand despite 2026 arrival decline",
+    "19-Year-Old Startled by 2-Meter Python Climbing Tree Beside Residential Building in Pattaya; Officials Capture and Release It",
+    "Pattaya Police Set Up Alcohol and Traffic Checkpoints for New Year 7 Dangerous Days; Loud Exhausts and Reckless Riding Warned"
   ],
   "flights": [
     {
@@ -472,8 +472,8 @@
       1668486,
       1671472,
       1666599,
-      1667801
+      1656772
     ]
   },
-  "last_update": "2026-12-29 08:52:52"
+  "last_update": "2026-12-29 16:06:07"
 }
