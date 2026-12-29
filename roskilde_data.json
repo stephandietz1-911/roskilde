@@ -1,41 +1,41 @@
 {
   "currencies": {
     "EUR": "36.35",
-    "EUR_trend": "→",
+    "EUR_trend": "↑",
     "DKK": "4.87",
-    "DKK_trend": "→",
+    "DKK_trend": "↑",
     "NOK": "3.42",
-    "NOK_trend": "→",
+    "NOK_trend": "↑",
     "USD": "34.05",
-    "USD_trend": "→",
+    "USD_trend": "↑",
     "AUD": "22.14",
     "AUD_trend": "↑",
     "RUB": "0.42",
     "RUB_trend": "→",
-    "BTC": "1,656,772",
+    "BTC": "1,635,366",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "30",
-    "wind_speed": "12",
-    "wind_dir": "NNE",
-    "aqi_value": "70",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "2.8"
+    "temp": "23",
+    "feels_like": "24",
+    "wind_speed": "6",
+    "wind_dir": "ENE",
+    "aqi_value": "50",
+    "aqi_status": "Good",
+    "aqi_color": "#10b981",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "WorldHotels opens Best Western Jomtien Beach Pattaya - Travel Daily News Asia-Pacific",
+    "Unlicensed Pattaya dive guide left missing Indian tourist alone underwater",
+    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls",
+    "Thai Airways International – Waterjet World Cup 2026–2027 at Jomtien Beach, Pattaya",
     "Norwegian church hosts New Year’s Eve party in Pattaya",
-    "Where to watch New Year fireworks 2027 in Bangkok, Chiang Mai and Chon Buri",
-    "Maldives shuts door on Israeli tourists while Thailand remains open",
-    "Nordic tourists show growing demand for Thailand despite 2026 arrival decline",
-    "19-Year-Old Startled by 2-Meter Python Climbing Tree Beside Residential Building in Pattaya; Officials Capture and Release It",
-    "Pattaya Police Set Up Alcohol and Traffic Checkpoints for New Year 7 Dangerous Days; Loud Exhausts and Reckless Riding Warned"
+    "Nordic tourists show growing demand for Thailand despite 2026 arrival decline"
   ],
   "flights": [
     {
@@ -152,7 +152,8 @@
       36.448,
       36.348,
       36.267,
-      36.345
+      36.345,
+      36.224
     ],
     "USD": [
       33.5649,
@@ -217,7 +218,8 @@
       34.0954,
       34.0401,
       33.9102,
-      34.0405
+      34.0405,
+      33.9749
     ],
     "DKK": [
       5.0984,
@@ -282,7 +284,8 @@
       4.8755,
       4.8622,
       4.8519,
-      4.8624
+      4.8624,
+      4.8455
     ],
     "NOK": [
       3.4961,
@@ -347,7 +350,8 @@
       3.4356,
       3.421,
       3.4009,
-      3.4195
+      3.4195,
+      3.4034
     ],
     "AUD": [
       23.3865,
@@ -412,7 +416,8 @@
       22.1461,
       22.1135,
       22.0979,
-      22.1292
+      22.1292,
+      22.108
     ],
     "RUB": [
       0.4105,
@@ -472,8 +477,8 @@
       1668486,
       1671472,
       1666599,
-      1656772
+      1635366
     ]
   },
-  "last_update": "2026-12-29 16:06:07"
+  "last_update": "2026-12-30 00:14:59"
 }
