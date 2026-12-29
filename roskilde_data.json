@@ -12,17 +12,17 @@
     "AUD_trend": "↑",
     "RUB": "0.42",
     "RUB_trend": "→",
-    "BTC": "1,635,366",
+    "BTC": "1,634,152",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "23",
-    "feels_like": "24",
-    "wind_speed": "6",
-    "wind_dir": "ENE",
-    "aqi_value": "50",
-    "aqi_status": "Good",
-    "aqi_color": "#10b981",
+    "temp": "22",
+    "feels_like": "23",
+    "wind_speed": "7",
+    "wind_dir": "NE",
+    "aqi_value": "52",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
     "uv_index": "0.0"
   },
   "alert": {
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
-    "WorldHotels opens Best Western Jomtien Beach Pattaya - Travel Daily News Asia-Pacific",
+    "Pattaya street flower selling and inaction remain problems for tourists and local businesses",
+    "Bali Hai Pier packed with Koh Larn holidaymakers ahead of Pattaya New Year celebrations",
+    "Pattaya teenager beaten over teasing moan as police lecture youths on dawn beach gathering",
+    "Chinese media highlight Anutin’s regional leadership at Mekong summit",
     "Unlicensed Pattaya dive guide left missing Indian tourist alone underwater",
-    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls",
-    "Thai Airways International – Waterjet World Cup 2026–2027 at Jomtien Beach, Pattaya",
-    "Norwegian church hosts New Year’s Eve party in Pattaya",
-    "Nordic tourists show growing demand for Thailand despite 2026 arrival decline"
+    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls"
   ],
   "flights": [
     {
@@ -477,8 +477,8 @@
       1668486,
       1671472,
       1666599,
-      1635366
+      1634152
     ]
   },
-  "last_update": "2026-12-30 00:14:59"
+  "last_update": "2026-12-30 05:43:48"
 }
