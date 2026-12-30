@@ -1,41 +1,39 @@
 {
   "currencies": {
     "EUR": "36.21",
-    "EUR_trend": "↓",
+    "EUR_trend": "↑",
     "DKK": "4.84",
-    "DKK_trend": "→",
+    "DKK_trend": "↑",
     "NOK": "3.40",
     "NOK_trend": "→",
     "USD": "33.98",
-    "USD_trend": "→",
+    "USD_trend": "↓",
     "AUD": "22.11",
-    "AUD_trend": "→",
+    "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,652,232",
+    "BTC": "1,643,719",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "31",
-    "wind_speed": "6",
-    "wind_dir": "WNW",
-    "aqi_value": "154",
+    "temp": "25",
+    "feels_like": "29",
+    "wind_speed": "2",
+    "wind_dir": "NNE",
+    "aqi_value": "119",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
-    "uv_index": "0.4"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Over 300 Police and Officials Deployed for First Day of Lively PATTAYA COUNTDOWN 2027; Fans Queue Early for Artists",
+    "Thailand Reports 22 Deaths in 161 Road Accidents on First Day of New Year Safety Campaign",
     "Pattaya Police Arrest Chinese Couple in Controlled Buy of Illegal “Zombie Pod” Heads Sold to Tourists; 115 Heads Seized",
-    "Ukrainian Woman Found Dead in Women’s Public Restroom at Pattaya City Police Station; No Signs of Struggle, Cause Under Investigation",
-    "Chonburi Deputy Governor Visits New Year Public Safety Checkpoints in Sri Racha",
-    "Foreign tourists joke about having Pattaya toddler as navigator",
-    "Tourist found dead in same cop station where WA man was held",
-    "Ukrainian woman found dead in Pattaya police toilet"
+    "Ukrainian Woman Found Dead in Women’s Public Restroom at Pattaya City Police Station; No Signs of Struggle, Cause Under Investigation"
   ],
   "flights": [
     {
@@ -152,7 +150,8 @@
       36.348,
       36.267,
       36.345,
-      36.224
+      36.224,
+      36.035
     ],
     "USD": [
       33.6546,
@@ -217,7 +216,8 @@
       34.0401,
       33.9102,
       34.0405,
-      33.9749
+      33.9749,
+      34.0049
     ],
     "DKK": [
       5.0861,
@@ -282,7 +282,8 @@
       4.8622,
       4.8519,
       4.8624,
-      4.8455
+      4.8455,
+      4.8202
     ],
     "NOK": [
       3.4964,
@@ -347,7 +348,8 @@
       3.421,
       3.4009,
       3.4195,
-      3.4034
+      3.4034,
+      3.3923
     ],
     "AUD": [
       23.3916,
@@ -412,7 +414,8 @@
       22.1135,
       22.0979,
       22.1292,
-      22.108
+      22.108,
+      22.0128
     ],
     "RUB": [
       0.4105,
@@ -473,8 +476,8 @@
       1671472,
       1666599,
       1633231,
-      1652232
+      1643719
     ]
   },
-  "last_update": "2026-12-30 17:43:29"
+  "last_update": "2026-12-31 01:06:08"
 }
