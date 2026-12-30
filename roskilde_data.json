@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.35",
-    "EUR_trend": "↑",
-    "DKK": "4.87",
-    "DKK_trend": "↑",
-    "NOK": "3.42",
-    "NOK_trend": "↑",
-    "USD": "34.05",
-    "USD_trend": "↑",
-    "AUD": "22.14",
-    "AUD_trend": "↑",
-    "RUB": "0.42",
+    "EUR": "36.21",
+    "EUR_trend": "↓",
+    "DKK": "4.84",
+    "DKK_trend": "→",
+    "NOK": "3.40",
+    "NOK_trend": "→",
+    "USD": "33.98",
+    "USD_trend": "→",
+    "AUD": "22.11",
+    "AUD_trend": "→",
+    "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,634,152",
-    "BTC_trend": "↓"
+    "BTC": "1,638,333",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "22",
-    "feels_like": "23",
-    "wind_speed": "7",
-    "wind_dir": "NE",
-    "aqi_value": "52",
+    "temp": "28",
+    "feels_like": "29",
+    "wind_speed": "9",
+    "wind_dir": "NNE",
+    "aqi_value": "57",
     "aqi_status": "Moderate",
     "aqi_color": "#f59e0b",
-    "uv_index": "0.0"
+    "uv_index": "5.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
-    "Pattaya street flower selling and inaction remain problems for tourists and local businesses",
+    "Ukrainian woman found dead in Pattaya police station toilet",
+    "11 People Injured as Tour Bus Carrying 45 Foreign Tourists Crashes in Surat Thani En Route to Koh Samui",
+    "Almaty to Pattaya or Phuket for 7 Nights: How to Choose",
     "Bali Hai Pier packed with Koh Larn holidaymakers ahead of Pattaya New Year celebrations",
-    "Pattaya teenager beaten over teasing moan as police lecture youths on dawn beach gathering",
-    "Chinese media highlight Anutin’s regional leadership at Mekong summit",
-    "Unlicensed Pattaya dive guide left missing Indian tourist alone underwater",
-    "Pattaya Announces Full Artist Lineup and Fireworks for Free Pattaya Countdown 2027, December 29–31 at Central Beach with 600 Vendor Stalls"
+    "WorldHotels opens Best Western Jomtien Beach Pattaya - Travel Daily News Asia-Pacific",
+    "Unlicensed Pattaya dive guide left missing Indian tourist alone underwater"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.113,
       38.023,
       37.71,
       37.752,
@@ -156,7 +155,6 @@
       36.224
     ],
     "USD": [
-      33.5649,
       33.6546,
       33.5947,
       33.6951,
@@ -222,7 +220,6 @@
       33.9749
     ],
     "DKK": [
-      5.0984,
       5.0861,
       5.0458,
       5.0508,
@@ -288,7 +285,6 @@
       4.8455
     ],
     "NOK": [
-      3.4961,
       3.4964,
       3.4815,
       3.5094,
@@ -354,7 +350,6 @@
       3.4034
     ],
     "AUD": [
-      23.3865,
       23.3916,
       23.3123,
       23.4528,
@@ -444,10 +439,10 @@
       0.4114,
       0.4102,
       0.4147,
-      0.4152
+      0.4152,
+      0.4145
     ],
     "BTC": [
-      2040232,
       2019439,
       2024147,
       2003454,
@@ -477,8 +472,9 @@
       1668486,
       1671472,
       1666599,
-      1634152
+      1633231,
+      1638333
     ]
   },
-  "last_update": "2026-12-30 05:43:48"
+  "last_update": "2026-12-30 10:02:26"
 }
