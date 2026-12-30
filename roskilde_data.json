@@ -12,15 +12,15 @@
     "AUD_trend": "↑",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,643,719",
+    "BTC": "1,691,149",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "29",
-    "wind_speed": "2",
-    "wind_dir": "NNE",
-    "aqi_value": "119",
+    "temp": "23",
+    "feels_like": "25",
+    "wind_speed": "4",
+    "wind_dir": "ENE",
+    "aqi_value": "122",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
     "uv_index": "0.0"
@@ -30,10 +30,12 @@
     "message": ""
   },
   "news": [
+    "17-Year-Old Boy Hospitalized After Group Assault on Jomtien Beach in Pattaya",
+    "Finnish man shot dead in Pattaya on Christmas Day, suspect confesses",
     "Over 300 Police and Officials Deployed for First Day of Lively PATTAYA COUNTDOWN 2027; Fans Queue Early for Artists",
     "Thailand Reports 22 Deaths in 161 Road Accidents on First Day of New Year Safety Campaign",
     "Pattaya Police Arrest Chinese Couple in Controlled Buy of Illegal “Zombie Pod” Heads Sold to Tourists; 115 Heads Seized",
-    "Ukrainian Woman Found Dead in Women’s Public Restroom at Pattaya City Police Station; No Signs of Struggle, Cause Under Investigation"
+    "Students bring holiday cheer and fundraising boost to Pattaya City Expats Club"
   ],
   "flights": [
     {
@@ -476,8 +478,8 @@
       1671472,
       1666599,
       1633231,
-      1643719
+      1691149
     ]
   },
-  "last_update": "2026-12-31 01:06:08"
+  "last_update": "2026-12-31 06:37:39"
 }
