@@ -12,30 +12,30 @@
     "AUD_trend": "→",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,737,179",
+    "BTC": "1,735,078",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "30",
-    "feels_like": "33",
-    "wind_speed": "7",
-    "wind_dir": "N",
-    "aqi_value": "93",
-    "aqi_status": "Moderate",
-    "aqi_color": "#f59e0b",
-    "uv_index": "6.1"
+    "temp": "27",
+    "feels_like": "31",
+    "wind_speed": "6",
+    "wind_dir": "NNW",
+    "aqi_value": "233",
+    "aqi_status": "Unhealthy",
+    "aqi_color": "#ef4444",
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm",
+    "Fans brave scorching heat ahead of Pattaya Countdown 2027",
     "Chinese couple arrested in Pattaya over ketamine vape cartridges",
-    "Ukrainian tourist found dead inside restroom at Pattaya Police Station",
     "17-Year-Old Boy Hospitalized After Group Assault on Jomtien Beach in Pattaya",
     "Finnish man shot dead in Pattaya on Christmas Day, suspect confesses",
-    "Over 300 Police and Officials Deployed for First Day of Lively PATTAYA COUNTDOWN 2027; Fans Queue Early for Artists",
-    "Thailand Reports 22 Deaths in 161 Road Accidents on First Day of New Year Safety Campaign"
+    "Over 300 Police and Officials Deployed for First Day of Lively PATTAYA COUNTDOWN 2027; Fans Queue Early for Artists"
   ],
   "flights": [
     {
@@ -474,8 +474,8 @@
       1666599,
       1633231,
       1699190,
-      1737179
+      1735078
     ]
   },
-  "last_update": "2026-12-31 10:53:44"
+  "last_update": "2026-12-31 18:56:07"
 }
