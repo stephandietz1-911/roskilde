@@ -1,26 +1,26 @@
 {
   "currencies": {
     "EUR": "36.04",
-    "EUR_trend": "→",
+    "EUR_trend": "↓",
     "DKK": "4.82",
-    "DKK_trend": "↓",
+    "DKK_trend": "→",
     "NOK": "3.40",
-    "NOK_trend": "→",
+    "NOK_trend": "↓",
     "USD": "33.99",
     "USD_trend": "↓",
     "AUD": "22.01",
-    "AUD_trend": "→",
+    "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,735,078",
-    "BTC_trend": "↑"
+    "BTC": "1,675,054",
+    "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "27",
-    "feels_like": "31",
-    "wind_speed": "6",
-    "wind_dir": "NNW",
-    "aqi_value": "233",
+    "temp": "32",
+    "feels_like": "37",
+    "wind_speed": "15",
+    "wind_dir": "SW",
+    "aqi_value": "200",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "Chonburi Governor Joins New Year Prayer Ceremony at Pattaya Temple as Countdown Festival Draws Massive Crowds",
+    "Foreign National, Believed to be Chinese, Arrested in Chonburi Over Alleged 28-Year Use of Stolen Thai Identity",
+    "Thailand Records a Total of 60 Deaths, 341 Accidents and 333 Injuries in Two Days of New Year Road Safety Campaign",
     "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm",
     "Fans brave scorching heat ahead of Pattaya Countdown 2027",
-    "Chinese couple arrested in Pattaya over ketamine vape cartridges",
-    "17-Year-Old Boy Hospitalized After Group Assault on Jomtien Beach in Pattaya",
-    "Finnish man shot dead in Pattaya on Christmas Day, suspect confesses",
-    "Over 300 Police and Officials Deployed for First Day of Lively PATTAYA COUNTDOWN 2027; Fans Queue Early for Artists"
+    "Chinese couple arrested in Pattaya over ketamine vape cartridges"
   ],
   "flights": [
     {
@@ -152,7 +152,8 @@
       36.267,
       36.345,
       36.224,
-      36.035
+      36.035,
+      36.084
     ],
     "USD": [
       33.5947,
@@ -217,7 +218,8 @@
       33.9102,
       34.0405,
       33.9749,
-      34.0049
+      34.0049,
+      34.0897
     ],
     "DKK": [
       5.0458,
@@ -282,7 +284,8 @@
       4.8519,
       4.8624,
       4.8455,
-      4.8202
+      4.8202,
+      4.8268
     ],
     "NOK": [
       3.4815,
@@ -347,7 +350,8 @@
       3.4009,
       3.4195,
       3.4034,
-      3.3923
+      3.3923,
+      3.4064
     ],
     "AUD": [
       23.3123,
@@ -412,7 +416,8 @@
       22.0979,
       22.1292,
       22.108,
-      22.0128
+      22.0128,
+      22.0968
     ],
     "RUB": [
       0.4105,
@@ -474,8 +479,8 @@
       1666599,
       1633231,
       1699190,
-      1735078
+      1675054
     ]
   },
-  "last_update": "2026-12-31 18:56:07"
+  "last_update": "2027-01-01 02:35:44"
 }
