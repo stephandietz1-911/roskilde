@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.21",
-    "EUR_trend": "↑",
-    "DKK": "4.84",
-    "DKK_trend": "↑",
+    "EUR": "36.04",
+    "EUR_trend": "→",
+    "DKK": "4.82",
+    "DKK_trend": "↓",
     "NOK": "3.40",
     "NOK_trend": "→",
-    "USD": "33.98",
+    "USD": "33.99",
     "USD_trend": "↓",
-    "AUD": "22.11",
-    "AUD_trend": "↑",
+    "AUD": "22.01",
+    "AUD_trend": "→",
     "RUB": "0.41",
-    "RUB_trend": "→",
-    "BTC": "1,691,149",
+    "RUB_trend": "↓",
+    "BTC": "1,737,179",
     "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "23",
-    "feels_like": "25",
-    "wind_speed": "4",
-    "wind_dir": "ENE",
-    "aqi_value": "122",
-    "aqi_status": "Unhealthy",
-    "aqi_color": "#ef4444",
-    "uv_index": "0.0"
+    "temp": "30",
+    "feels_like": "33",
+    "wind_speed": "7",
+    "wind_dir": "N",
+    "aqi_value": "93",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "6.1"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Chinese couple arrested in Pattaya over ketamine vape cartridges",
+    "Ukrainian tourist found dead inside restroom at Pattaya Police Station",
     "17-Year-Old Boy Hospitalized After Group Assault on Jomtien Beach in Pattaya",
     "Finnish man shot dead in Pattaya on Christmas Day, suspect confesses",
     "Over 300 Police and Officials Deployed for First Day of Lively PATTAYA COUNTDOWN 2027; Fans Queue Early for Artists",
-    "Thailand Reports 22 Deaths in 161 Road Accidents on First Day of New Year Safety Campaign",
-    "Pattaya Police Arrest Chinese Couple in Controlled Buy of Illegal “Zombie Pod” Heads Sold to Tourists; 115 Heads Seized",
-    "Students bring holiday cheer and fundraising boost to Pattaya City Expats Club"
+    "Thailand Reports 22 Deaths in 161 Road Accidents on First Day of New Year Safety Campaign"
   ],
   "flights": [
     {
@@ -90,7 +90,6 @@
   ],
   "history": {
     "EUR": [
-      38.023,
       37.71,
       37.752,
       37.836,
@@ -156,7 +155,6 @@
       36.035
     ],
     "USD": [
-      33.6546,
       33.5947,
       33.6951,
       33.5753,
@@ -222,7 +220,6 @@
       34.0049
     ],
     "DKK": [
-      5.0861,
       5.0458,
       5.0508,
       5.0619,
@@ -288,7 +285,6 @@
       4.8202
     ],
     "NOK": [
-      3.4964,
       3.4815,
       3.5094,
       3.5105,
@@ -354,7 +350,6 @@
       3.3923
     ],
     "AUD": [
-      23.3916,
       23.3123,
       23.4528,
       23.4424,
@@ -445,10 +440,10 @@
       0.4102,
       0.4147,
       0.4152,
-      0.4145
+      0.4145,
+      0.4095
     ],
     "BTC": [
-      2019439,
       2024147,
       2003454,
       1789331,
@@ -478,8 +473,9 @@
       1671472,
       1666599,
       1633231,
-      1691149
+      1699190,
+      1737179
     ]
   },
-  "last_update": "2026-12-31 06:37:39"
+  "last_update": "2026-12-31 10:53:44"
 }
