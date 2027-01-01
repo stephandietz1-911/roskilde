@@ -12,30 +12,30 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,683,985",
-    "BTC_trend": "↑"
+    "BTC": "1,674,886",
+    "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "31",
-    "feels_like": "35",
-    "wind_speed": "10",
-    "wind_dir": "W",
-    "aqi_value": "136",
+    "temp": "25",
+    "feels_like": "29",
+    "wind_speed": "6",
+    "wind_dir": "E",
+    "aqi_value": "222",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
-    "uv_index": "5.2"
+    "uv_index": "0.0"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Thailand Records a Total of 109 Deaths, 532 Accidents, and 502 Injuries in Three Days of New Year Road Safety Campaign",
+    "Tourists Complain of Foreign Women Carrying Young Children Aggressively Selling Flowers on Walking Street in Pattaya During New Year Countdown; Call for Action",
+    "Nong Nooch World Pattaya Opens New Sky Train Attraction for New Year 2027",
     "Pattaya Countdown 2027 Draws Over 100,000 Visitors, Generates 5bn Baht Boost",
     "Pattaya New Year countdown packs beach with Thai and foreign crowds",
-    "Alaska State Troopers. . Happy New Year from your Alaska State Troopers! The secret to an amazing 2027 starts by celebrating responsibly tonight. We will be patrolling Alaska's Roads to ensure drivers are safe and following the law. Remember to never operate a vehicle while under the influence.",
-    "Woman on Motorbike Killed in New Year’s Day Crash After Car Driver Crosses Lanes and Crashes Into Grocery Shop Near Pattaya",
-    "Pattaya Street Fight Leaves Two Men Injured After Dispute Over Loud Engine Revving",
-    "Koh Sichang Sees New Year Rush as Tourists Flock to Island for Countdown Celebrations"
+    "Hansen looking forward to the weekend in Pattaya"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1633231,
       1699190,
       1681450,
-      1683985
+      1674886
     ]
   },
-  "last_update": "2027-01-01 14:56:25"
+  "last_update": "2027-01-01 23:25:57"
 }
