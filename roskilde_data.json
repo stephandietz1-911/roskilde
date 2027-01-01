@@ -12,15 +12,15 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,674,886",
+    "BTC": "1,632,505",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "29",
+    "temp": "24",
+    "feels_like": "27",
     "wind_speed": "6",
-    "wind_dir": "E",
-    "aqi_value": "222",
+    "wind_dir": "ENE",
+    "aqi_value": "187",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
     "uv_index": "0.0"
@@ -30,12 +30,12 @@
     "message": ""
   },
   "news": [
+    "Thailand Launches Online Cannabis Export Notification System Effective January 1st, 2027",
+    "Thai Rock Legend Sek Loso Hospitalised After More Than 200 Gigs in Six Months",
     "Thailand Records a Total of 109 Deaths, 532 Accidents, and 502 Injuries in Three Days of New Year Road Safety Campaign",
     "Tourists Complain of Foreign Women Carrying Young Children Aggressively Selling Flowers on Walking Street in Pattaya During New Year Countdown; Call for Action",
-    "Nong Nooch World Pattaya Opens New Sky Train Attraction for New Year 2027",
     "Pattaya Countdown 2027 Draws Over 100,000 Visitors, Generates 5bn Baht Boost",
-    "Pattaya New Year countdown packs beach with Thai and foreign crowds",
-    "Hansen looking forward to the weekend in Pattaya"
+    "Pattaya New Year countdown packs beach with Thai and foreign crowds"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1633231,
       1699190,
       1681450,
-      1674886
+      1632505
     ]
   },
-  "last_update": "2027-01-01 23:25:57"
+  "last_update": "2027-01-02 05:23:47"
 }
