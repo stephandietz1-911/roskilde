@@ -12,30 +12,30 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,676,836",
-    "BTC_trend": "↓"
+    "BTC": "1,683,985",
+    "BTC_trend": "↑"
   },
   "weather": {
-    "temp": "25",
-    "feels_like": "27",
-    "wind_speed": "9",
-    "wind_dir": "ENE",
-    "aqi_value": "171",
+    "temp": "31",
+    "feels_like": "35",
+    "wind_speed": "10",
+    "wind_dir": "W",
+    "aqi_value": "136",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
-    "uv_index": "0.9"
+    "uv_index": "5.2"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Pattaya Countdown 2027 Draws Over 100,000 Visitors, Generates 5bn Baht Boost",
+    "Pattaya New Year countdown packs beach with Thai and foreign crowds",
+    "Alaska State Troopers. . Happy New Year from your Alaska State Troopers! The secret to an amazing 2027 starts by celebrating responsibly tonight. We will be patrolling Alaska's Roads to ensure drivers are safe and following the law. Remember to never operate a vehicle while under the influence.",
+    "Woman on Motorbike Killed in New Year’s Day Crash After Car Driver Crosses Lanes and Crashes Into Grocery Shop Near Pattaya",
     "Pattaya Street Fight Leaves Two Men Injured After Dispute Over Loud Engine Revving",
-    "Koh Sichang Sees New Year Rush as Tourists Flock to Island for Countdown Celebrations",
-    "Chonburi Governor Leads Joint Inspection of Walking Street on New Year’s Eve, Focuses on Fire Safety and Clear Escape Routes",
-    "New Year excitement in Thailand! Celebrations moved from the river to the beaches",
-    "Chonburi Governor Joins New Year Prayer Ceremony at Pattaya Temple as Countdown Festival Draws Massive Crowds",
-    "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm"
+    "Koh Sichang Sees New Year Rush as Tourists Flock to Island for Countdown Celebrations"
   ],
   "flights": [
     {
@@ -480,8 +480,8 @@
       1633231,
       1699190,
       1681450,
-      1676836
+      1683985
     ]
   },
-  "last_update": "2027-01-01 07:56:38"
+  "last_update": "2027-01-01 14:56:25"
 }
