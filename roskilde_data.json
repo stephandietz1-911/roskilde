@@ -1,41 +1,41 @@
 {
   "currencies": {
-    "EUR": "36.04",
+    "EUR": "36.06",
     "EUR_trend": "↓",
     "DKK": "4.82",
     "DKK_trend": "→",
     "NOK": "3.40",
-    "NOK_trend": "↓",
-    "USD": "33.99",
+    "NOK_trend": "→",
+    "USD": "34.07",
     "USD_trend": "↓",
-    "AUD": "22.01",
+    "AUD": "22.08",
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "↓",
-    "BTC": "1,675,054",
+    "BTC": "1,676,836",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "32",
-    "feels_like": "37",
-    "wind_speed": "15",
-    "wind_dir": "SW",
-    "aqi_value": "200",
+    "temp": "25",
+    "feels_like": "27",
+    "wind_speed": "9",
+    "wind_dir": "ENE",
+    "aqi_value": "171",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
-    "uv_index": "0.0"
+    "uv_index": "0.9"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Pattaya Street Fight Leaves Two Men Injured After Dispute Over Loud Engine Revving",
+    "Koh Sichang Sees New Year Rush as Tourists Flock to Island for Countdown Celebrations",
+    "Chonburi Governor Leads Joint Inspection of Walking Street on New Year’s Eve, Focuses on Fire Safety and Clear Escape Routes",
+    "New Year excitement in Thailand! Celebrations moved from the river to the beaches",
     "Chonburi Governor Joins New Year Prayer Ceremony at Pattaya Temple as Countdown Festival Draws Massive Crowds",
-    "Foreign National, Believed to be Chinese, Arrested in Chonburi Over Alleged 28-Year Use of Stolen Thai Identity",
-    "Thailand Records a Total of 60 Deaths, 341 Accidents and 333 Injuries in Two Days of New Year Road Safety Campaign",
-    "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm",
-    "Fans brave scorching heat ahead of Pattaya Countdown 2027",
-    "Chinese couple arrested in Pattaya over ketamine vape cartridges"
+    "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm"
   ],
   "flights": [
     {
@@ -446,10 +446,10 @@
       0.4147,
       0.4152,
       0.4145,
-      0.4095
+      0.4095,
+      0.4076
     ],
     "BTC": [
-      2024147,
       2003454,
       1789331,
       1541412,
@@ -479,8 +479,9 @@
       1666599,
       1633231,
       1699190,
-      1675054
+      1681450,
+      1676836
     ]
   },
-  "last_update": "2027-01-01 02:35:44"
+  "last_update": "2027-01-01 07:56:38"
 }
