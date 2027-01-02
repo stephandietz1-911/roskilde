@@ -12,30 +12,30 @@
     "AUD_trend": "↓",
     "RUB": "0.41",
     "RUB_trend": "→",
-    "BTC": "1,610,471",
+    "BTC": "1,600,358",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "28",
-    "feels_like": "29",
-    "wind_speed": "22",
+    "temp": "31",
+    "feels_like": "33",
+    "wind_speed": "13",
     "wind_dir": "ENE",
-    "aqi_value": "102",
-    "aqi_status": "Unhealthy",
-    "aqi_color": "#ef4444",
-    "uv_index": "4.5"
+    "aqi_value": "88",
+    "aqi_status": "Moderate",
+    "aqi_color": "#f59e0b",
+    "uv_index": "1.6"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "Scuba gear found off Pattaya during search for missing Indian tourist, 31",
+    "Pattaya skyline - 6th ILCA Asian & Open Championships in Pattaya - Day 4",
     "NuNew and LYKN Headline Pattaya Countdown 2027 | ThaiLately",
-    "Rose sellers accused of grabbing tourists and tugging at clothes on Walking Street",
+    "Happy Norwegian tourist gets missing bag back in Pattaya",
     "Foreign man damages shrine and statues outside Banglamung Police Station",
-    "Thailand Launches Online Cannabis Export Notification System Effective January 1st, 2027",
-    "Thai Rock Legend Sek Loso Hospitalised After More Than 200 Gigs in Six Months",
-    "Thailand Records a Total of 109 Deaths, 532 Accidents, and 502 Injuries in Three Days of New Year Road Safety Campaign"
+    "Thailand Launches Online Cannabis Export Notification System Effective January 1st, 2027"
   ],
   "flights": [
     {
@@ -481,8 +481,8 @@
       1699190,
       1681450,
       1611969,
-      1610471
+      1600358
     ]
   },
-  "last_update": "2027-01-02 09:48:54"
+  "last_update": "2027-01-02 16:54:16"
 }
