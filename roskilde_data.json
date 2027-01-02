@@ -11,31 +11,31 @@
     "AUD": "22.08",
     "AUD_trend": "↓",
     "RUB": "0.41",
-    "RUB_trend": "↓",
-    "BTC": "1,632,505",
+    "RUB_trend": "→",
+    "BTC": "1,610,471",
     "BTC_trend": "↓"
   },
   "weather": {
-    "temp": "24",
-    "feels_like": "27",
-    "wind_speed": "6",
+    "temp": "28",
+    "feels_like": "29",
+    "wind_speed": "22",
     "wind_dir": "ENE",
-    "aqi_value": "187",
+    "aqi_value": "102",
     "aqi_status": "Unhealthy",
     "aqi_color": "#ef4444",
-    "uv_index": "0.0"
+    "uv_index": "4.5"
   },
   "alert": {
     "active": false,
     "message": ""
   },
   "news": [
+    "NuNew and LYKN Headline Pattaya Countdown 2027 | ThaiLately",
+    "Rose sellers accused of grabbing tourists and tugging at clothes on Walking Street",
+    "Foreign man damages shrine and statues outside Banglamung Police Station",
     "Thailand Launches Online Cannabis Export Notification System Effective January 1st, 2027",
     "Thai Rock Legend Sek Loso Hospitalised After More Than 200 Gigs in Six Months",
-    "Thailand Records a Total of 109 Deaths, 532 Accidents, and 502 Injuries in Three Days of New Year Road Safety Campaign",
-    "Tourists Complain of Foreign Women Carrying Young Children Aggressively Selling Flowers on Walking Street in Pattaya During New Year Countdown; Call for Action",
-    "Pattaya Countdown 2027 Draws Over 100,000 Visitors, Generates 5bn Baht Boost",
-    "Pattaya New Year countdown packs beach with Thai and foreign crowds"
+    "Thailand Records a Total of 109 Deaths, 532 Accidents, and 502 Injuries in Three Days of New Year Road Safety Campaign"
   ],
   "flights": [
     {
@@ -447,10 +447,10 @@
       0.4152,
       0.4145,
       0.4095,
-      0.4076
+      0.4076,
+      0.4069
     ],
     "BTC": [
-      2003454,
       1789331,
       1541412,
       1462492,
@@ -480,8 +480,9 @@
       1633231,
       1699190,
       1681450,
-      1632505
+      1611969,
+      1610471
     ]
   },
-  "last_update": "2027-01-02 05:23:47"
+  "last_update": "2027-01-02 09:48:54"
 }
